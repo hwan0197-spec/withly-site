@@ -1,0 +1,139 @@
+/* with-ly.kr 첫 화면 — 앱 theme.dart 토큰(2026-12-02). 다른 페이지(약관·처리방침·지원)는 style.css. */
+:root {
+  --bg: #F2F4F7; --surface: #FFFFFF; --surface2: #EEF0F3; --line: #E0E3E7;
+  --text1: #191E28; --text2: #545B66; --text3: #999FA8;
+  --accent: #08777C; --accent-strong: #045255; --accent-soft: #D8F5F6; --on-accent: #FFFFFF;
+  --hero-a: #08777C; --hero-b: #16A8A6;
+  --w-hue: #A86E12; --w-soft: #FDF0D2; --r-hue: #2F6FBF; --r-soft: #DCEBFA;
+  --l-hue: #5E4FD3; --l-soft: #E8E5FD; --m-hue: #08777C; --m-soft: #D8F5F6;
+  --radius: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151A20; --surface: #22282F; --surface2: #2E353D; --line: #3D454C;
+    --text1: #EEF0F3; --text2: #B0B5BA; --text3: #676C73;
+    --accent: #17D0D8; --accent-strong: #8CEAEF; --accent-soft: #0C3D3F; --on-accent: #151A20;
+    --hero-a: #0A4F53; --hero-b: #0C6A6C;
+    --w-hue: #E0A458; --w-soft: #3D3320; --r-hue: #6FA8EE; --r-soft: #1F3348;
+    --l-hue: #A99CF7; --l-soft: #2F2B4B; --m-hue: #17D0D8; --m-soft: #0C3D3F;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body.home {
+  margin: 0; background: var(--bg); color: var(--text1);
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Hiragino Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+  font-size: 16px; line-height: 1.65; word-break: keep-all; overflow-wrap: anywhere;
+}
+[lang="ja"] { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Pretendard Variable", sans-serif; word-break: normal; line-break: strict; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+a { color: var(--accent); }
+h1, h2, h3 { line-height: 1.3; letter-spacing: -0.01em; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* 위 막대 — 앱 홈처럼 흰 바탕에 워드마크 */
+.topbar { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+.topbar-in { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+.brand { text-decoration: none; display: inline-flex; align-items: baseline; gap: 6px; }
+.brand .b1 { color: var(--accent); font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
+.brand .b2 { color: var(--text1); font-weight: 700; font-size: 15px; letter-spacing: 0.18em; }
+.langs { display: flex; gap: 4px; background: var(--surface2); border-radius: 999px; padding: 3px; }
+.langs button {
+  font: inherit; font-size: 13px; font-weight: 600; border: 0; background: transparent; color: var(--text2);
+  padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px;
+}
+.langs button[aria-selected="true"] { background: var(--surface); color: var(--accent); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+
+/* 첫 화면 */
+.hero { background: linear-gradient(150deg, var(--hero-a), var(--hero-b)); color: #fff; overflow: hidden; }
+.hero-in { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 32px; padding-top: 56px; padding-bottom: 0; }
+.hero-text { padding-bottom: 56px; }
+.eyebrow { margin: 0 0 10px; font-weight: 600; font-size: 15px; opacity: .85; }
+.hero h1 { margin: 0; font-size: clamp(32px, 5.2vw, 52px); font-weight: 800; letter-spacing: -0.02em; }
+.hero h1 em { font-style: normal; color: #B8F3F2; }
+.hero-sub { margin: 14px 0 26px; font-size: 18px; opacity: .92; }
+.hero-note { margin: 12px 0 0; font-size: 14px; opacity: .8; }
+.stores { display: flex; flex-wrap: wrap; gap: 10px; }
+.store {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 22px;
+  border-radius: 14px; background: #0B0F14; color: #fff; text-decoration: none; font-weight: 700; font-size: 15px;
+  transition: transform .15s ease;
+}
+.store:hover { transform: translateY(-1px); }
+.hero .store:last-child { background: #fff; color: #0B0F14; }
+.hero-phone { align-self: end; display: flex; justify-content: center; }
+.hero-phone .phone { width: min(300px, 70vw); margin-bottom: -70px; transform: rotate(-4deg); }
+
+/* 휴대폰 틀 */
+.phone { border: 9px solid #11161C; border-radius: 40px; background: #11161C; overflow: hidden; box-shadow: 0 24px 48px rgba(4, 40, 42, .28); }
+.phone img { display: block; width: 100%; height: auto; border-radius: 31px; }
+.phone.sm { border-width: 7px; border-radius: 32px; box-shadow: 0 12px 28px rgba(0, 0, 0, .14); }
+.phone.sm img { border-radius: 25px; }
+
+.block { padding-top: 40px; }
+.block h2 { font-size: 24px; margin: 0 0 16px; }
+
+/* 영역 타일 — 앱 홈 '영역별 연습'과 같은 그림·색 */
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.tile { background: var(--surface); border-radius: var(--radius); height: 76px; display: flex; align-items: center; gap: 14px; padding: 0 18px; font-weight: 700; font-size: 18px; }
+.glyph { width: 34px; height: 34px; flex: none; }
+.tile-writing { --h: var(--w-hue); --s: var(--w-soft); }
+.tile-reading { --h: var(--r-hue); --s: var(--r-soft); }
+.tile-listening { --h: var(--l-hue); --s: var(--l-soft); }
+.tile-mock { --h: var(--m-hue); --s: var(--m-soft); }
+.tile .g-fill { color: var(--s); }
+.tile .g-line { color: var(--h); }
+
+/* 장점 6장 — 스토어 사진과 같은 순서·문구 */
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.shot { background: var(--surface); border-radius: 22px; padding: 26px 24px 0; overflow: hidden; display: flex; flex-direction: column; }
+.shot-label { margin: 0; color: var(--accent); font-weight: 700; font-size: 14px; }
+.shot h3 { margin: 6px 0 8px; font-size: 23px; font-weight: 800; }
+.shot-p { margin: 0 0 22px; color: var(--text2); font-size: 15px; }
+.shot .phone { margin: auto auto -120px; width: 78%; }
+.shot:nth-child(3n+1) { background: linear-gradient(170deg, var(--surface) 55%, var(--accent-soft)); }
+
+/* 채점 원칙 */
+.tcards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.tcard { background: var(--surface); border-radius: var(--radius); padding: 20px 22px; }
+.tcard h3 { margin: 0 0 6px; font-size: 17px; color: var(--accent-strong); }
+@media (prefers-color-scheme: dark) { .tcard h3 { color: var(--accent); } }
+.tcard p { margin: 0; color: var(--text2); font-size: 15px; }
+
+/* 언어 */
+.langbox { background: var(--surface); border-radius: 22px; padding: 26px 24px; }
+.langbox h2 { margin: 0 0 4px; }
+.langbox p { margin: 0 0 16px; color: var(--text2); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { background: var(--accent-soft); color: var(--accent-strong); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .chip { color: var(--accent-strong); } }
+
+/* 아래 받기 */
+.cta { margin-top: 40px; background: linear-gradient(150deg, var(--hero-a), var(--hero-b)); color: #fff; text-align: center; padding: 44px 0; }
+.cta h2 { margin: 0 0 18px; font-size: 26px; }
+.cta .stores { justify-content: center; }
+.cta .store:last-child { background: #fff; color: #0B0F14; }
+
+/* 회사 정보 */
+.info { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: var(--radius); overflow: hidden; font-size: 15px; }
+.info th, .info td { text-align: left; vertical-align: top; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.info tr:last-child th, .info tr:last-child td { border-bottom: 0; }
+.info th { width: 9em; color: var(--text2); font-weight: 600; }
+.disclaimer { color: var(--text3); font-size: 13px; margin: 14px 0 0; }
+
+.foot { padding: 40px 0 48px; color: var(--text3); font-size: 14px; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 8px; }
+.foot a { color: var(--text2); }
+
+@media (max-width: 860px) {
+  .hero-in { grid-template-columns: 1fr; padding-top: 36px; gap: 8px; }
+  .hero-text { padding-bottom: 8px; }
+  .hero-phone .phone { width: min(250px, 64vw); margin-bottom: -110px; }
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+  .shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin: 0 -16px; padding: 0 16px 6px; scrollbar-width: none; }
+  .shots::-webkit-scrollbar { display: none; }
+  .shot { flex: 0 0 82%; scroll-snap-align: center; }
+  .tcards { grid-template-columns: 1fr; }
+  .info th { width: 7em; }
+}
+@media (max-width: 380px) { .langs button { padding: 6px 9px; } .brand .b2 { display: none; } }
