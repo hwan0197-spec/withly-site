@@ -34,6 +34,7 @@
   var initial = known.indexOf(fromHash) >= 0 ? fromHash
     : fromAnchor ? fromAnchor
     : known.indexOf(fromBrowser) >= 0 ? fromBrowser
+    : known.indexOf('en') >= 0 ? 'en'   // 한·일·영이 아닌 브라우저(베트남·태국 등)는 영어부터(2026-12-02, 8개 언어권 홍보)
     : known[0];
 
   buttons.forEach(function (b) {
