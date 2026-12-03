@@ -19,19 +19,31 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<style>
+/* 앱 링크 페이지 — 시안 A(2026-12-03 사용자 결정): 흰 카드 가운데 아이콘, 기기에 맞는 스토어 버튼 하나 크게. 색은 style.css·앱 theme.dart와 같다 */
+:root{--p:#08777C;--pd:#045255;--bg:#F2F4F7;--b:#E0E3E7;--t:#191E28;--t2:#545B66}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--t);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Noto Sans JP",sans-serif;-webkit-font-smoothing:antialiased;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px}
+.card{background:#fff;border-radius:24px;padding:36px 24px 28px;width:100%;max-width:400px;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,.05)}
+.icon{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 20px rgba(8,119,124,.18);display:block;margin:0 auto}
+h1{font-size:26px;margin:18px 0 6px}
+.sub{color:var(--t2);margin:0 0 26px;font-size:16px}
+.spark{display:inline-block;width:.6em;height:.6em;background:var(--p);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);margin-left:3px;vertical-align:.05em}
+.btn{display:flex;align-items:center;justify-content:center;height:52px;border-radius:14px;font-weight:700;font-size:17px;background:var(--p);color:#fff;text-decoration:none}
+.alt{display:block;margin:14px 0 22px;color:var(--pd);font-weight:600;font-size:15px;text-decoration:none}
+hr{border:0;border-top:1px solid var(--b);margin:0 0 16px}
+.small{font-size:14px;color:var(--t2);margin:0;line-height:1.5}
+</style>
 </head>
 <body>
-<header><div class="wrap"><a href="./">withly</a></div></header>
-<main>
-<div class="card">
+<main class="card">
+  <img class="icon" src="img/icon_288.png" alt="withly TOPIK">
   <h1>withly TOPIK</h1>
-  <p>스토어로 이동합니다 · ストアへ移動します · Opening the store…</p>
-  <p class="stores">
-    <a class="store-btn" id="ios" href="https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&amp;ct=app-noscript&amp;mt=8">App Store</a>
-    <a class="store-btn" id="android" href="https://play.google.com/store/apps/details?id=kr.withly.topik&amp;referrer=utm_source%3Dapp-noscript%26utm_medium%3Dlink%26utm_campaign%3Dapp-noscript">Google Play</a>
-  </p>
-</div>
+  <p class="sub">TOPIK past exams · Writing check<span class="spark"></span></p>
+  <a class="btn" id="main" href="https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&amp;ct=app-noscript&amp;mt=8">Get it on the App Store</a>
+  <a class="alt" id="alt" href="https://play.google.com/store/apps/details?id=kr.withly.topik&amp;referrer=utm_source%3Dapp-noscript%26utm_medium%3Dlink%26utm_campaign%3Dapp-noscript">Android? Get it on Google Play</a>
+  <hr>
+  <p class="small">Already installed? Open <b>withly TOPIK</b> from your home screen.</p>
 </main>
 <script>
 // 채널별 측정 링크: with-ly.kr/app?c=<채널> → 기기에 맞는 스토어로, c 값을 애플 ct · 플레이 utm 으로 넘긴다.
@@ -43,11 +55,17 @@
   var ios = 'https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&ct=' + c + '&mt=8';
   var android = 'https://play.google.com/store/apps/details?id=kr.withly.topik&referrer=' +
     encodeURIComponent('utm_source=' + c + '&utm_medium=link&utm_campaign=' + c);
-  document.getElementById('ios').href = ios;
-  document.getElementById('android').href = android;
   var ua = navigator.userAgent || '';
   var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   var isAndroid = /Android/.test(ua);
+  // 큰 버튼은 그 기기의 스토어, 아래 작은 줄은 다른 스토어(PC는 App Store가 크게)
+  var main = document.getElementById('main'), alt = document.getElementById('alt');
+  if (isAndroid) {
+    main.href = android; main.textContent = 'Get it on Google Play';
+    alt.href = ios; alt.textContent = 'iPhone? Get it on the App Store';
+  } else {
+    main.href = ios; alt.href = android;
+  }
   if (isIOS) location.replace(ios);
   else if (isAndroid) location.replace(android);
 })();
