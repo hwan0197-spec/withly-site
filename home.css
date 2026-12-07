@@ -37,8 +37,14 @@ h1, h2, h3 { line-height: 1.3; letter-spacing: -0.01em; }
 .brand { text-decoration: none; display: inline-flex; align-items: baseline; gap: 6px; }
 .brand .b1 { color: var(--accent); font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
 .brand .b2 { color: var(--text1); font-weight: 700; font-size: 15px; letter-spacing: 0.18em; }
-.langs { display: flex; gap: 4px; background: var(--surface2); border-radius: 999px; padding: 3px; }
+.langs { display: flex; flex-wrap: nowrap; gap: 4px; background: var(--surface2); border-radius: 999px; padding: 3px; overflow-x: auto; min-width: 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.langs::-webkit-scrollbar { display: none; }
+.topbar-in .brand { flex: 0 0 auto; }
+.langs a { flex: 0 0 auto; white-space: nowrap; text-decoration: none; font-size: 13px; font-weight: 600; color: var(--text2); padding: 6px 12px; border-radius: 999px; min-height: 32px; box-sizing: border-box; display: inline-flex; align-items: center; }
+.langs a:hover { color: var(--accent); }
+.langs a[aria-current] { background: var(--surface); color: var(--accent); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 .langs button {
+  flex: 0 0 auto; white-space: nowrap;
   font: inherit; font-size: 13px; font-weight: 600; border: 0; background: transparent; color: var(--text2);
   padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px;
 }
@@ -138,4 +144,4 @@ a.chip:hover { background: var(--accent); color: var(--on-accent); }
   .tcards { grid-template-columns: 1fr; }
   .info th { width: 7em; }
 }
-@media (max-width: 380px) { .langs button { padding: 6px 9px; } .brand .b2 { display: none; } }
+@media (max-width: 380px) { .langs button, .langs a { padding: 6px 9px; } .brand .b2 { display: none; } }

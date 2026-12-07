@@ -29,12 +29,8 @@
 <style>
 body.home.lp { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Noto Sans Thai", "Thonburi", "Noto Sans Myanmar", "Myanmar Sangam MN", "Myanmar Text", "PingFang SC", "PingFang TC", "Noto Sans SC", "Noto Sans TC", "Microsoft YaHei", "Microsoft JhengHei", sans-serif; }
 .lp [lang="my"], .lp:lang(my) { line-height: 1.9; }
-.lp .langnav { display: flex; flex-wrap: nowrap; gap: 6px; overflow-x: auto; min-width: 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-.lp .langnav::-webkit-scrollbar { display: none; }
-.lp .langnav a { white-space: nowrap; flex: 0 0 auto; text-decoration: none; background: var(--surface2); color: var(--text2); border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; }
-.lp .langnav a[aria-current] { background: var(--accent-soft); color: var(--accent-strong); }
 .lp .topbar-in { gap: 14px; }
-.lp .brand { flex: 0 0 auto; }
+.lp .langs [aria-current] { pointer-events: none; }
 .lp .hero h1 { font-size: clamp(30px, 5vw, 46px); }
 .lp .hero-sub { font-size: 18px; line-height: 1.6; max-width: 34em; }
 .lp .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
@@ -55,10 +51,10 @@ body.home.lp { font-family: "Pretendard Variable", Pretendard, -apple-system, Bl
 <body class="home lp">
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="../" aria-label="withly TOPIK"><span class="b1">withly</span><span class="b2">TOPIK</span></a>
-  <nav class="langnav" aria-label="Language">
+  <nav class="langs" aria-label="Language">
     <a href="../#ko">한국어</a>
     <a href="../#ja">日本語</a>
-    <a href="../#en">English</a>
+    <a href="../#en">EN</a>
     <a href="../vi/" lang="vi">Tiếng Việt</a>
     <a href="./" aria-current="page">简体中文</a>
     <a href="../zh-hant/" lang="zh-Hant">繁體中文</a>
@@ -149,6 +145,6 @@ body.home.lp { font-family: "Pretendard Variable", Pretendard, -apple-system, Bl
   </nav>
   <p>© 2026 Withly Co., Ltd.</p>
 </div></footer>
-<script>(function(){var n=document.querySelector('.langnav'),a=n&&n.querySelector('[aria-current]');if(a)n.scrollLeft=a.offsetLeft-n.offsetLeft-40;})();</script>
+<script>(function(){var n=document.querySelector('.langs'),a=n&&n.querySelector('[aria-current]');if(a)n.scrollLeft=a.offsetLeft-n.offsetLeft-40;})();</script>
 </body>
 </html>
