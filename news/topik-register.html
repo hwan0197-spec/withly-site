@@ -13,45 +13,35 @@
 <meta property="og:image" content="https://with-ly.kr/news/register_v2.png">
 <link rel="canonical" href="https://with-ly.kr/news/topik-register.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=20261209">
-<style>
-/* 글 페이지 — 이 파일은 앱 저장소 scripts/news_web.py가 만든다(손으로 고치지 않는다) */
-.thumb { display: block; width: 100%; height: auto; border-radius: 8px; margin: 0 0 16px; }
-.card h1 { line-height: 1.35; word-break: keep-all; }
-.card h2 { padding-left: 10px; border-left: 4px solid var(--primary); border-radius: 2px; word-break: keep-all; }
-.card p, .card li { word-break: keep-all; overflow-wrap: anywhere; }
-/* 일본어는 띄어쓰기가 없어 keep-all이면 문장부호에서만 줄이 바뀐다 — 보통 줄바꿈으로 */
-section[lang="ja"] h1, section[lang="ja"] h2, section[lang="ja"] p, section[lang="ja"] li,
-section[lang="zh-Hans"] h1, section[lang="zh-Hans"] h2, section[lang="zh-Hans"] p, section[lang="zh-Hans"] li { word-break: normal; line-break: strict; }
-.card ul { padding-left: 1.2em; }
-.card li::marker { color: var(--primary); }
-.src { border-top: 1px solid var(--border); padding-top: 14px; margin-top: 28px; margin-bottom: 8px; }
-figure { margin: 16px 0; }
-figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
-figcaption { color: var(--text-secondary); font-size: 13px; margin-top: 6px; }
-</style>
+<link rel="apple-touch-icon" href="../img/icon_192.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../home.css?v=20261209c">
 </head>
-<body>
-<header><div class="wrap">
-  <a href="../">withly</a>
-  <nav>
-    <a href="../">홈 · Home</a>
-    <a href="../support.html">지원 · Support</a>
-  </nav>
+<body class="home">
+<!-- 이 파일은 앱 저장소 scripts/news_web.py가 만든다(손으로 고치지 않는다) -->
+<header class="topbar"><div class="wrap topbar-in">
+  <a class="brand" href="../" aria-label="withly TOPIK"><span class="b1">withly</span><span class="b2">TOPIK</span></a>
+  <div class="langs">
+    <button type="button" data-lang="ko" aria-selected="true">한국어</button>
+    <button type="button" data-lang="ja" aria-selected="false">日本語</button>
+    <button type="button" data-lang="en" aria-selected="false">English</button>
+    <button type="button" data-lang="vi" aria-selected="false">Tiếng Việt</button>
+    <button type="button" data-lang="zh" aria-selected="false">简体中文</button>
+  </div>
 </div></header>
 <main>
-<div class="langs">
-  <button type="button" data-lang="ko" aria-selected="true">한국어</button>
-  <button type="button" data-lang="ja" aria-selected="false">日本語</button>
-  <button type="button" data-lang="en" aria-selected="false">English</button>
-  <button type="button" data-lang="vi" aria-selected="false">Tiếng Việt</button>
-  <button type="button" data-lang="zh" aria-selected="false">简体中文</button>
-</div>
 
-<section data-lang="ko" lang="ko"><div class="card">
-<img class="thumb" src="register_v2.png" alt="" width="1200" height="675">
-<h1>한국에서 TOPIK 접수하기 — 실제 화면으로 따라 하기</h1>
-<p class="revised">게시 2026-12-09 · withly TOPIK 소식</p>
+<section data-lang="ko" lang="ko">
+<div class="hero post-hero"><div class="wrap post-hero-in">
+  <div class="hero-text">
+    <p class="eyebrow">TOPIK 소식 · 시험 가이드</p>
+    <h1>한국에서 TOPIK 접수하기 — 실제 화면으로 따라 하기</h1>
+    <p class="hero-note">게시 2026-12-09</p>
+  </div>
+  <div class="post-thumb"><img src="register_v2.png" alt="" width="1200" height="675"></div>
+</div></div>
+<div class="wrap"><article class="post">
 <p>제110회 TOPIK(2027년 1월 10일)을 저희가 직접 접수해 봤습니다. 그때 본 화면과 겪은 일을 순서대로 정리했습니다. 한국에서 시험을 볼 때의 방법이며, 해외에서는 현지 시행 기관에서 접수합니다. 날짜와 규정은 제110회 공지 기준이니, 접수 전에 그 회차 공지를 꼭 확인하세요.</p>
 <h2>접수 전에 준비할 것</h2>
 <ul>
@@ -140,17 +130,24 @@ figcaption { color: var(--text-secondary); font-size: 13px; margin-top: 6px; }
 <figure><img src="https://yyqlkwhfdnvtesnmvvrq.supabase.co/storage/v1/object/public/news-images/reg110/09_refund_request.png" alt="My Page — Refund request" width="474" height="420" loading="lazy"><figcaption>My Page — Refund request</figcaption></figure>
 <h2>다음 접수</h2>
 <p>제111회 TOPIK의 한국 접수 기간은 2027년 1월 26일~2월 1일입니다. 지역별로 열리는 날과 환불 기한은 회차마다 공지로 나옵니다.</p>
-<div class="notice">접수를 마쳤다면 설정 → ‘학습 목표 다시 정하기’에서 시험 날짜를 골라 보세요. 홈에서 시험까지 남은 날을 볼 수 있어요.</div>
+<div class="callout">접수를 마쳤다면 설정 → ‘학습 목표 다시 정하기’에서 시험 날짜를 골라 보세요. 홈에서 시험까지 남은 날을 볼 수 있어요.</div>
 <p>위 안내는 withly TOPIK 앱 기준입니다. TOPIK 공개 기출과 쓰기 AI 첨삭을 담은 앱이고, iOS·Android에서 무료입니다.</p>
-<p class="stores"><a class="store-btn" href="https://with-ly.kr/app?c=news_web">withly TOPIK 앱 받기</a></p>
-<p class="revised src">출처: TOPIK 홈페이지 공지 「제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]」(2026.12.1). 화면은 2026년 12월 9일 접수 때의 모습이며, 바뀔 수 있습니다.</p>
-<p class="revised">이 글은 주식회사 위슬리가 직접 접수하며 정리한 안내이며, 시험 주관 기관의 공식 안내가 아닙니다. 날짜와 규정은 반드시 TOPIK 홈페이지 공지에서 확인하세요.</p>
-</div></section>
+<p class="src">출처: TOPIK 홈페이지 공지 「제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]」(2026.12.1). 화면은 2026년 12월 9일 접수 때의 모습이며, 바뀔 수 있습니다.</p>
+<p class="fine">이 글은 주식회사 위슬리가 직접 접수하며 정리한 안내이며, 시험 주관 기관의 공식 안내가 아닙니다. 날짜와 규정은 반드시 TOPIK 홈페이지 공지에서 확인하세요.</p>
+</article></div>
+<div class="cta"><div class="wrap"><h2>TOPIK 공개 기출 · 쓰기 AI 첨삭</h2><div class="stores"><a class="store" href="https://with-ly.kr/app?c=news_web">withly TOPIK 앱 받기</a></div></div></div>
+</section>
 
-<section data-lang="ja" lang="ja"><div class="card">
-<img class="thumb" src="register_v2.png" alt="" width="1200" height="675">
-<h1>韓国でTOPIKに出願する — 実際の画面で順番に</h1>
-<p class="revised">掲載 2026-12-09 · withly TOPIK お知らせ</p>
+<section data-lang="ja" lang="ja">
+<div class="hero post-hero"><div class="wrap post-hero-in">
+  <div class="hero-text">
+    <p class="eyebrow">TOPIKお知らせ · 試験ガイド</p>
+    <h1>韓国でTOPIKに出願する — 実際の画面で順番に</h1>
+    <p class="hero-note">掲載 2026-12-09</p>
+  </div>
+  <div class="post-thumb"><img src="register_v2.png" alt="" width="1200" height="675"></div>
+</div></div>
+<div class="wrap"><article class="post">
 <p>第110回TOPIK(2027年1月10日)に、私たちが実際に出願してみました。そのとき見た画面と気づいたことを順番にまとめます。韓国で受験する場合の方法で、海外では現地の実施機関で出願します。日付と規定は第110回の公式案内によるものです。出願の前に、受ける回の案内を必ず確認してください。</p>
 <h2>出願の前に準備するもの</h2>
 <ul>
@@ -239,17 +236,24 @@ figcaption { color: var(--text-secondary); font-size: 13px; margin-top: 6px; }
 <figure><img src="https://yyqlkwhfdnvtesnmvvrq.supabase.co/storage/v1/object/public/news-images/reg110/09_refund_request.png" alt="My Page — Refund request" width="474" height="420" loading="lazy"><figcaption>My Page — Refund request</figcaption></figure>
 <h2>次の出願</h2>
 <p>第111回TOPIKの韓国での出願期間は、2027年1月26日〜2月1日です。地域ごとの開始日と払い戻しの期限は、回ごとに公式案内で発表されます。</p>
-<div class="notice">出願が終わったら、設定 →「学習目標を決め直す」で試験日を選んでみてください。ホームで試験までの残り日数が見られます。</div>
+<div class="callout">出願が終わったら、設定 →「学習目標を決め直す」で試験日を選んでみてください。ホームで試験までの残り日数が見られます。</div>
 <p>上の案内はwithly TOPIKアプリでの操作です。TOPIKの公開過去問と作文のAI添削が入ったアプリで、iOS・Androidで無料です。</p>
-<p class="stores"><a class="store-btn" href="https://with-ly.kr/app?c=news_web">withly TOPIKアプリを入手</a></p>
-<p class="revised src">出典:TOPIK公式サイトのお知らせ「제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]」(2026.12.1)。画面は2026年12月9日の出願時のもので、変わることがあります。</p>
-<p class="revised">この記事は株式会社ウィズリーが実際に出願しながらまとめた案内で、試験の実施機関による公式の案内ではありません。日付と規定は必ずTOPIK公式サイトのお知らせでご確認ください。</p>
-</div></section>
+<p class="src">出典:TOPIK公式サイトのお知らせ「제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]」(2026.12.1)。画面は2026年12月9日の出願時のもので、変わることがあります。</p>
+<p class="fine">この記事は株式会社ウィズリーが実際に出願しながらまとめた案内で、試験の実施機関による公式の案内ではありません。日付と規定は必ずTOPIK公式サイトのお知らせでご確認ください。</p>
+</article></div>
+<div class="cta"><div class="wrap"><h2>TOPIK公開過去問 · 作文AI添削</h2><div class="stores"><a class="store" href="https://with-ly.kr/app?c=news_web">withly TOPIKアプリを入手</a></div></div></div>
+</section>
 
-<section data-lang="en" lang="en"><div class="card">
-<img class="thumb" src="register_v2.png" alt="" width="1200" height="675">
-<h1>Registering for TOPIK in Korea — a walkthrough with real screens</h1>
-<p class="revised">Posted 2026-12-09 · withly TOPIK News</p>
+<section data-lang="en" lang="en">
+<div class="hero post-hero"><div class="wrap post-hero-in">
+  <div class="hero-text">
+    <p class="eyebrow">TOPIK News · Exam guide</p>
+    <h1>Registering for TOPIK in Korea — a walkthrough with real screens</h1>
+    <p class="hero-note">Posted 2026-12-09</p>
+  </div>
+  <div class="post-thumb"><img src="register_v2.png" alt="" width="1200" height="675"></div>
+</div></div>
+<div class="wrap"><article class="post">
 <p>We registered for the 110th TOPIK (January 10, 2027) ourselves. Here is what we saw and learned, step by step. This guide is for taking the test in Korea; outside Korea, you register through your local test organizer. Dates and rules come from the official notice for the 110th test, so check the notice for your own round before you register.</p>
 <h2>Before you register</h2>
 <ul>
@@ -338,17 +342,24 @@ figcaption { color: var(--text-secondary); font-size: 13px; margin-top: 6px; }
 <figure><img src="https://yyqlkwhfdnvtesnmvvrq.supabase.co/storage/v1/object/public/news-images/reg110/09_refund_request.png" alt="My Page — Refund request" width="474" height="420" loading="lazy"><figcaption>My Page — Refund request</figcaption></figure>
 <h2>Next registration</h2>
 <p>Registration in Korea for the 111th TOPIK runs from January 26 to February 1, 2027. The days each region opens and the refund deadlines are announced for each test.</p>
-<div class="notice">Finished registering? Go to Settings → “Change my study goal” and pick your exam date to see the countdown on Home.</div>
+<div class="callout">Finished registering? Go to Settings → “Change my study goal” and pick your exam date to see the countdown on Home.</div>
 <p>The tip above is for the withly TOPIK app — released TOPIK past exams with AI writing feedback, free on iOS and Android.</p>
-<p class="stores"><a class="store-btn" href="https://with-ly.kr/app?c=news_web">Get the withly TOPIK app</a></p>
-<p class="revised src">Source: TOPIK website notice “제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]” (December 1, 2026). Screens are as of December 9, 2026 and may change.</p>
-<p class="revised">This guide was written by Withly Co., Ltd. from our own registration and is not an official notice from the test organizer. Always check dates and rules in the notice on the TOPIK website.</p>
-</div></section>
+<p class="src">Source: TOPIK website notice “제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]” (December 1, 2026). Screens are as of December 9, 2026 and may change.</p>
+<p class="fine">This guide was written by Withly Co., Ltd. from our own registration and is not an official notice from the test organizer. Always check dates and rules in the notice on the TOPIK website.</p>
+</article></div>
+<div class="cta"><div class="wrap"><h2>TOPIK past exams · AI writing feedback</h2><div class="stores"><a class="store" href="https://with-ly.kr/app?c=news_web">Get the withly TOPIK app</a></div></div></div>
+</section>
 
-<section data-lang="vi" lang="vi"><div class="card">
-<img class="thumb" src="register_v2.png" alt="" width="1200" height="675">
-<h1>Đăng ký thi TOPIK tại Hàn Quốc — làm theo từng bước với màn hình thực tế</h1>
-<p class="revised">Đăng ngày 2026-12-09 · Tin tức withly TOPIK</p>
+<section data-lang="vi" lang="vi">
+<div class="hero post-hero"><div class="wrap post-hero-in">
+  <div class="hero-text">
+    <p class="eyebrow">Tin tức TOPIK · Hướng dẫn thi</p>
+    <h1>Đăng ký thi TOPIK tại Hàn Quốc — làm theo từng bước với màn hình thực tế</h1>
+    <p class="hero-note">Đăng ngày 2026-12-09</p>
+  </div>
+  <div class="post-thumb"><img src="register_v2.png" alt="" width="1200" height="675"></div>
+</div></div>
+<div class="wrap"><article class="post">
 <p>Chúng tôi đã tự đăng ký kỳ thi TOPIK lần thứ 110 (ngày 10 tháng 1 năm 2027). Bài này ghi lại theo thứ tự những màn hình đã thấy và những điều đã gặp. Đây là cách đăng ký khi thi tại Hàn Quốc; ở nước ngoài, bạn đăng ký qua cơ quan tổ chức thi tại nước đó. Ngày và quy định dựa theo thông báo của kỳ thi lần thứ 110, vì vậy trước khi đăng ký hãy xem kỹ thông báo của kỳ thi bạn sẽ dự.</p>
 <h2>Chuẩn bị trước khi đăng ký</h2>
 <ul>
@@ -437,17 +448,24 @@ figcaption { color: var(--text-secondary); font-size: 13px; margin-top: 6px; }
 <figure><img src="https://yyqlkwhfdnvtesnmvvrq.supabase.co/storage/v1/object/public/news-images/reg110/09_refund_request.png" alt="My Page — Refund request" width="474" height="420" loading="lazy"><figcaption>My Page — Refund request</figcaption></figure>
 <h2>Đợt đăng ký tiếp theo</h2>
 <p>Thời gian đăng ký tại Hàn Quốc của kỳ thi TOPIK lần thứ 111 là từ ngày 26 tháng 1 đến ngày 1 tháng 2 năm 2027. Ngày mở theo từng khu vực và hạn hoàn tiền được công bố trong thông báo của mỗi kỳ thi.</p>
-<div class="notice">Đăng ký xong rồi? Hãy vào Cài đặt → ‘Chọn lại mục tiêu học tập’ và chọn ngày thi. Bạn sẽ thấy số ngày còn lại đến kỳ thi trên màn hình chính.</div>
+<div class="callout">Đăng ký xong rồi? Hãy vào Cài đặt → ‘Chọn lại mục tiêu học tập’ và chọn ngày thi. Bạn sẽ thấy số ngày còn lại đến kỳ thi trên màn hình chính.</div>
 <p>Hướng dẫn trên là thao tác trong ứng dụng withly TOPIK — ứng dụng có đề thi TOPIK đã công bố và chữa bài Viết bằng AI, miễn phí trên iOS và Android.</p>
-<p class="stores"><a class="store-btn" href="https://with-ly.kr/app?c=news_web">Tải ứng dụng withly TOPIK</a></p>
-<p class="revised src">Nguồn: Thông báo trên trang TOPIK 「제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]」 (2026.12.1). Màn hình là lúc đăng ký ngày 9 tháng 12 năm 2026 và có thể thay đổi. Đây là bản dịch; nếu có khác biệt, bản tiếng Hàn và thông báo chính thức được ưu tiên.</p>
-<p class="revised">Bài này do Withly Co., Ltd. viết từ lần tự đăng ký của chúng tôi, không phải thông báo chính thức của cơ quan tổ chức thi. Hãy luôn kiểm tra ngày và quy định trong thông báo trên trang TOPIK.</p>
-</div></section>
+<p class="src">Nguồn: Thông báo trên trang TOPIK 「제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]」 (2026.12.1). Màn hình là lúc đăng ký ngày 9 tháng 12 năm 2026 và có thể thay đổi. Đây là bản dịch; nếu có khác biệt, bản tiếng Hàn và thông báo chính thức được ưu tiên.</p>
+<p class="fine">Bài này do Withly Co., Ltd. viết từ lần tự đăng ký của chúng tôi, không phải thông báo chính thức của cơ quan tổ chức thi. Hãy luôn kiểm tra ngày và quy định trong thông báo trên trang TOPIK.</p>
+</article></div>
+<div class="cta"><div class="wrap"><h2>Đề TOPIK đã công bố · AI chữa bài Viết</h2><div class="stores"><a class="store" href="https://with-ly.kr/app?c=news_web">Tải ứng dụng withly TOPIK</a></div></div></div>
+</section>
 
-<section data-lang="zh" lang="zh-Hans"><div class="card">
-<img class="thumb" src="register_v2.png" alt="" width="1200" height="675">
-<h1>在韩国报名TOPIK — 跟着实际页面一步步操作</h1>
-<p class="revised">发布于 2026-12-09 · withly TOPIK 资讯</p>
+<section data-lang="zh" lang="zh-Hans">
+<div class="hero post-hero"><div class="wrap post-hero-in">
+  <div class="hero-text">
+    <p class="eyebrow">TOPIK资讯 · 考试指南</p>
+    <h1>在韩国报名TOPIK — 跟着实际页面一步步操作</h1>
+    <p class="hero-note">发布于 2026-12-09</p>
+  </div>
+  <div class="post-thumb"><img src="register_v2.png" alt="" width="1200" height="675"></div>
+</div></div>
+<div class="wrap"><article class="post">
 <p>我们亲自报名了第110届TOPIK（2027年1月10日）。这里按顺序整理了当时看到的页面和遇到的情况。本文介绍的是在韩国参加考试时的报名方法，在海外请通过当地的考试承办机构报名。日期和规定以第110届公告为准，报名前请务必确认该届的公告。</p>
 <h2>报名前的准备</h2>
 <ul>
@@ -536,16 +554,23 @@ figcaption { color: var(--text-secondary); font-size: 13px; margin-top: 6px; }
 <figure><img src="https://yyqlkwhfdnvtesnmvvrq.supabase.co/storage/v1/object/public/news-images/reg110/09_refund_request.png" alt="My Page — Refund request" width="474" height="420" loading="lazy"><figcaption>My Page — Refund request</figcaption></figure>
 <h2>下一次报名</h2>
 <p>第111届TOPIK的韩国报名时间是2027年1月26日~2月1日。各地区的开放日期和退款期限会在每一届的公告中公布。</p>
-<div class="notice">报名完成了吗？请在设置 →“重新设定学习目标”中选择考试日期。在首页可以看到距离考试还剩多少天。</div>
+<div class="callout">报名完成了吗？请在设置 →“重新设定学习目标”中选择考试日期。在首页可以看到距离考试还剩多少天。</div>
 <p>以上是withly TOPIK应用内的操作。这款应用收录了TOPIK公开真题和AI写作批改，可在iOS和Android上免费使用。</p>
-<p class="stores"><a class="store-btn" href="https://with-ly.kr/app?c=news_web">下载withly TOPIK应用</a></p>
-<p class="revised src">来源：TOPIK官网公告「제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]」（2026.12.1）。页面为2026年12月9日报名时的样子，可能会有变化。本文为译文，如有出入，以韩文原文和官方公告为准。</p>
-<p class="revised">本文由Withly Co., Ltd.根据亲自报名的经过整理，并非考试主办机构的官方说明。日期和规定请务必以TOPIK官网公告为准。</p>
-</div></section>
+<p class="src">来源：TOPIK官网公告「제110회 한국어능력시험(TOPIK) 접수 안내[대한민국]」（2026.12.1）。页面为2026年12月9日报名时的样子，可能会有变化。本文为译文，如有出入，以韩文原文和官方公告为准。</p>
+<p class="fine">本文由Withly Co., Ltd.根据亲自报名的经过整理，并非考试主办机构的官方说明。日期和规定请务必以TOPIK官网公告为准。</p>
+</article></div>
+<div class="cta"><div class="wrap"><h2>TOPIK公开真题 · AI写作批改</h2><div class="stores"><a class="store" href="https://with-ly.kr/app?c=news_web">下载withly TOPIK应用</a></div></div></div>
+</section>
 </main>
-<footer>
-  <p>© 2026 Withly Co., Ltd. · <a href="../">with-ly.kr</a> · <a href="../privacy.html">개인정보처리방침 · Privacy</a> · <a href="../terms.html">이용약관 · Terms</a></p>
-</footer>
-<script src="../lang.js?v=20261209"></script>
+<footer class="foot"><div class="wrap">
+  <nav>
+    <a href="../">withly TOPIK · Home</a>
+    <a href="../support.html">지원 · Support</a>
+    <a href="../privacy.html">개인정보처리방침 · Privacy</a>
+    <a href="../terms.html">이용약관 · Terms</a>
+  </nav>
+  <p>© 2026 Withly Co., Ltd.</p>
+</div></footer>
+<script src="../lang.js?v=20261209c"></script>
 </body>
 </html>
