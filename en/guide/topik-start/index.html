@@ -11,6 +11,8 @@
 <link rel="alternate" hreflang="ko" href="https://with-ly.kr/guide/topik-start/">
 <link rel="alternate" hreflang="ja" href="https://with-ly.kr/ja/guide/topik-start/">
 <link rel="alternate" hreflang="en" href="https://with-ly.kr/en/guide/topik-start/">
+<link rel="alternate" hreflang="vi" href="https://with-ly.kr/vi/guide/topik-start/">
+<link rel="alternate" hreflang="zh-Hans" href="https://with-ly.kr/zh-hans/guide/topik-start/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="withly TOPIK">
 <meta property="og:title" content="Getting started with TOPIK — test format, score needed for each level, and a study order">
@@ -24,6 +26,9 @@
 <link rel="stylesheet" href="../../../home.css?v=20261209e">
 <style>
 .topbar-in { gap: 14px; } .langs [aria-current] { pointer-events: none; }
+/* home.css의 body 규칙(word-break: keep-all — 한국어용)이 [lang] 규칙을 이겨서, 띄어쓰기가 없는 언어는 여기서 다시 푼다 */
+body.home:lang(ja) { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Pretendard Variable", sans-serif; word-break: normal; line-break: strict; }
+body.home:lang(zh) { word-break: normal; line-break: strict; }
 .post-hero-in.solo { grid-template-columns: 1fr; }
 .post ol { margin: 10px 0; padding-left: 1.4em; } .post ol li { margin: 10px 0; } .post ol li::marker { color: var(--accent); font-weight: 700; }
 .post .tblwrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 14px; }
@@ -32,12 +37,16 @@
 .post .tbl tr:last-child th, .post .tbl tr:last-child td { border-bottom: 0; }
 .post .tbl th { color: var(--text2); font-weight: 700; white-space: nowrap; overflow-wrap: normal; word-break: keep-all; }
 .post .tbl tr:first-child th { background: var(--accent-soft); color: var(--accent-strong); }
-.post .more { margin-top: 28px; font-weight: 600; }
+.post .more { margin-top: 12px; font-weight: 600; }
+.post .more-h { margin: 34px 0 8px; font-size: 17px; font-weight: 800; }
+.post .more-list { margin: 0; padding-left: 1.2em; } .post .more-list li { margin: 7px 0; }
+.glist { display: grid; gap: 16px; padding-top: 28px; padding-bottom: 44px; }
+.glist .guide h2 { font-size: 21px; } .glist .guide-p { margin-bottom: 0; } .glist .guide.noimg { grid-template-columns: 1fr; } .glist .guide.noimg .guide-text { padding: 12px 18px; }
 @media (max-width: 640px) { .post .tbl { font-size: 14px; } .post .tbl th, .post .tbl td { padding: 9px 10px; } .post .tbl th { white-space: normal; } .post .tbl th:first-child { min-width: 5.6em; } }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Getting started with TOPIK — test format, score for each level, and a study order","inLanguage":"en","datePublished":"2026-12-11","dateModified":"2026-12-11","mainEntityOfPage":"https://with-ly.kr/en/guide/topik-start/","author":{"@type":"Organization","name":"Withly Co., Ltd.","url":"https://with-ly.kr/"},"publisher":{"@type":"Organization","name":"Withly Co., Ltd.","url":"https://with-ly.kr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Getting started with TOPIK — test format, score for each level, and a study order", "inLanguage": "en", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "mainEntityOfPage": "https://with-ly.kr/en/guide/topik-start/", "author": {"@type": "Organization", "name": "Withly Co., Ltd.", "url": "https://with-ly.kr/"}, "publisher": {"@type": "Organization", "name": "Withly Co., Ltd.", "url": "https://with-ly.kr/"}}</script>
 </head>
-<body class="home">
+<body class="home" lang="en">
 <!-- 이 파일은 앱 저장소 scripts/site_guide.py가 만든다(손으로 고치지 않는다) -->
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="../../../en/" aria-label="withly TOPIK"><span class="b1">withly</span><span class="b2">TOPIK</span></a>
@@ -45,6 +54,8 @@
     <a href="../../../guide/topik-start/" lang="ko">한국어</a>
     <a href="../../../ja/guide/topik-start/" lang="ja">日本語</a>
     <a href="./" aria-current="page">EN</a>
+    <a href="../../../vi/guide/topik-start/" lang="vi">Tiếng Việt</a>
+    <a href="../../../zh-hans/guide/topik-start/" lang="zh-Hans">简体中文</a>
   </nav>
 </div></header>
 <main>
@@ -111,15 +122,26 @@
 
 <h2>What can I do with the withly TOPIK app?</h2>
 <p>withly TOPIK, the app behind this guide, helps with steps 2, 5 and 6 above. You can solve 12 rounds of TOPIK I and II released by NIIED, unchanged and free of charge, and for writing questions 51 and 52 the AI shows the reason for each deduction and a corrected sentence for every blank (currently free up to 10 times a day). Scores are for study reference only; the app does not predict real exam scores or levels.</p>
-<p class="more"><a href="../../../news/topik-register.html#en">Registering for TOPIK in Korea →</a></p>
 <p class="src">Source: the official TOPIK website (www.topik.go.kr) — “토픽 소개”, and “시험 소개” and “문항 구성” under “토픽 PBT” — <a href="https://www.topik.go.kr/TWGUID/TWGUID0010.do" rel="noopener">https://www.topik.go.kr/TWGUID/TWGUID0010.do</a> · <a href="https://www.topik.go.kr/HMENU0/HMENU00016.do" rel="noopener">https://www.topik.go.kr/HMENU0/HMENU00016.do</a> · <a href="https://www.topik.go.kr/HMENU0/HMENU00017.do" rel="noopener">https://www.topik.go.kr/HMENU0/HMENU00017.do</a>. Checked on December 11, 2026; details may change. This is a translation; if anything differs, the Korean original and the official guide take priority.</p>
 <p class="fine">This guide was written by Withly Co., Ltd. from the official guide and is not an official notice from the test organizer. Always check dates, fees and rules on the official TOPIK website.</p>
+<p class="more-h">More guides</p>
+<ul class="more-list">
+  <li><a href="../../../en/guide/topik-overview/">TOPIK at a glance</a></li>
+  <li><a href="../../../en/guide/schedule-2027/">2027 TOPIK test dates</a></li>
+  <li><a href="../../../news/topik-register.html#en">Registering for TOPIK in Korea</a></li>
+  <li><a href="../../../en/guide/exam-day/">TOPIK test day: what to bring and how the day runs</a></li>
+  <li><a href="../../../en/guide/writing-51-52/">Questions 51 and 52</a></li>
+  <li><a href="../../../en/guide/writing-53-chart/">Question 53: describe graphs and tables with sentence patterns</a></li>
+  <li><a href="../../../en/guide/writing-53-54-answer-sheet/">Questions 53 and 54</a></li>
+</ul>
+<p class="more"><a href="../../../en/guide/">TOPIK guides →</a></p>
 </article></div>
 <div class="cta"><div class="wrap"><h2>TOPIK past exams · AI writing feedback</h2><div class="stores"><a class="store" href="https://with-ly.kr/app?c=guide_web">Get the withly TOPIK app</a></div></div></div>
 </main>
 <footer class="foot"><div class="wrap">
   <nav>
     <a href="../../../en/">withly TOPIK home</a>
+    <a href="../../../en/guide/">TOPIK guides</a>
     <a href="../../../support.html">지원 · Support</a>
     <a href="../../../privacy.html">개인정보처리방침 · Privacy</a>
     <a href="../../../terms.html">이용약관 · Terms</a>

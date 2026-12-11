@@ -34,6 +34,9 @@
 <style>
 body.home.lp { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Noto Sans Thai", "Thonburi", "Noto Sans Myanmar", "Myanmar Sangam MN", "Myanmar Text", "PingFang SC", "PingFang TC", "Noto Sans SC", "Noto Sans TC", "Microsoft YaHei", "Microsoft JhengHei", sans-serif; }
 .lp [lang="my"], .lp:lang(my) { line-height: 1.9; }
+/* home.css의 body 규칙(word-break: keep-all — 한국어용)이 [lang] 규칙을 이겨서, 띄어쓰기가 없는 언어는 여기서 다시 푼다 */
+body.home.lp:lang(zh), body.home.lp:lang(th), body.home.lp:lang(my) { word-break: normal; }
+body.home.lp:lang(zh) { line-break: strict; }
 .lp .topbar-in { gap: 14px; }
 .lp .langs [aria-current] { pointer-events: none; }
 .lp .hero h1 { font-size: clamp(30px, 5vw, 46px); }
@@ -146,6 +149,7 @@ body.home.lp { font-family: "Pretendard Variable", Pretendard, -apple-system, Bl
 </main>
 <footer class="foot"><div class="wrap">
   <nav>
+    <a href="guide/topik-start/">TOPIK入门备考</a>
     <a href="../support.html">Support</a>
     <a href="../privacy.html">Privacy</a>
     <a href="../terms.html">Terms</a>

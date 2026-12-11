@@ -11,6 +11,8 @@
 <link rel="alternate" hreflang="ko" href="https://with-ly.kr/guide/topik-start/">
 <link rel="alternate" hreflang="ja" href="https://with-ly.kr/ja/guide/topik-start/">
 <link rel="alternate" hreflang="en" href="https://with-ly.kr/en/guide/topik-start/">
+<link rel="alternate" hreflang="vi" href="https://with-ly.kr/vi/guide/topik-start/">
+<link rel="alternate" hreflang="zh-Hans" href="https://with-ly.kr/zh-hans/guide/topik-start/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="withly TOPIK">
 <meta property="og:title" content="TOPIK 처음 준비하기 — 시험 구성, 등급별 점수, 공부 순서">
@@ -24,6 +26,9 @@
 <link rel="stylesheet" href="../../home.css?v=20261209e">
 <style>
 .topbar-in { gap: 14px; } .langs [aria-current] { pointer-events: none; }
+/* home.css의 body 규칙(word-break: keep-all — 한국어용)이 [lang] 규칙을 이겨서, 띄어쓰기가 없는 언어는 여기서 다시 푼다 */
+body.home:lang(ja) { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Pretendard Variable", sans-serif; word-break: normal; line-break: strict; }
+body.home:lang(zh) { word-break: normal; line-break: strict; }
 .post-hero-in.solo { grid-template-columns: 1fr; }
 .post ol { margin: 10px 0; padding-left: 1.4em; } .post ol li { margin: 10px 0; } .post ol li::marker { color: var(--accent); font-weight: 700; }
 .post .tblwrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 14px; }
@@ -32,12 +37,16 @@
 .post .tbl tr:last-child th, .post .tbl tr:last-child td { border-bottom: 0; }
 .post .tbl th { color: var(--text2); font-weight: 700; white-space: nowrap; overflow-wrap: normal; word-break: keep-all; }
 .post .tbl tr:first-child th { background: var(--accent-soft); color: var(--accent-strong); }
-.post .more { margin-top: 28px; font-weight: 600; }
+.post .more { margin-top: 12px; font-weight: 600; }
+.post .more-h { margin: 34px 0 8px; font-size: 17px; font-weight: 800; }
+.post .more-list { margin: 0; padding-left: 1.2em; } .post .more-list li { margin: 7px 0; }
+.glist { display: grid; gap: 16px; padding-top: 28px; padding-bottom: 44px; }
+.glist .guide h2 { font-size: 21px; } .glist .guide-p { margin-bottom: 0; } .glist .guide.noimg { grid-template-columns: 1fr; } .glist .guide.noimg .guide-text { padding: 12px 18px; }
 @media (max-width: 640px) { .post .tbl { font-size: 14px; } .post .tbl th, .post .tbl td { padding: 9px 10px; } .post .tbl th { white-space: normal; } .post .tbl th:first-child { min-width: 5.6em; } }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"TOPIK 처음 준비하기 — 시험 구성, 등급별 점수, 공부 순서","inLanguage":"ko","datePublished":"2026-12-11","dateModified":"2026-12-11","mainEntityOfPage":"https://with-ly.kr/guide/topik-start/","author":{"@type":"Organization","name":"Withly Co., Ltd.","url":"https://with-ly.kr/"},"publisher":{"@type":"Organization","name":"Withly Co., Ltd.","url":"https://with-ly.kr/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "TOPIK 처음 준비하기 — 시험 구성, 등급별 점수, 공부 순서", "inLanguage": "ko", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "mainEntityOfPage": "https://with-ly.kr/guide/topik-start/", "author": {"@type": "Organization", "name": "Withly Co., Ltd.", "url": "https://with-ly.kr/"}, "publisher": {"@type": "Organization", "name": "Withly Co., Ltd.", "url": "https://with-ly.kr/"}}</script>
 </head>
-<body class="home">
+<body class="home" lang="ko">
 <!-- 이 파일은 앱 저장소 scripts/site_guide.py가 만든다(손으로 고치지 않는다) -->
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="../../" aria-label="withly TOPIK"><span class="b1">withly</span><span class="b2">TOPIK</span></a>
@@ -45,6 +54,8 @@
     <a href="./" aria-current="page">한국어</a>
     <a href="../../ja/guide/topik-start/" lang="ja">日本語</a>
     <a href="../../en/guide/topik-start/" lang="en">EN</a>
+    <a href="../../vi/guide/topik-start/" lang="vi">Tiếng Việt</a>
+    <a href="../../zh-hans/guide/topik-start/" lang="zh-Hans">简体中文</a>
   </nav>
 </div></header>
 <main>
@@ -111,15 +122,26 @@
 
 <h2>withly TOPIK 앱으로는 무엇을 할 수 있나요?</h2>
 <p>이 글을 쓴 withly TOPIK은 위 순서의 2·5·6번을 돕는 앱입니다. 국립국제교육원이 공개한 TOPIK I·II 기출 12개 회차를 원문 그대로 무료로 풀 수 있고, 쓰기 51·52번은 AI가 빈칸마다 감점 이유와 고친 문장을 보여 줍니다(지금은 하루 10회까지 무료). 점수는 학습 참고용이며 실제 시험 점수나 등급을 예측하지 않습니다.</p>
-<p class="more"><a href="../../news/topik-register.html#ko">한국에서 TOPIK 접수하기 →</a></p>
 <p class="src">출처: TOPIK 공식 사이트(www.topik.go.kr)의 토픽 소개, 토픽 PBT 시험 소개·문항 구성 — <a href="https://www.topik.go.kr/TWGUID/TWGUID0010.do" rel="noopener">https://www.topik.go.kr/TWGUID/TWGUID0010.do</a> · <a href="https://www.topik.go.kr/HMENU0/HMENU00016.do" rel="noopener">https://www.topik.go.kr/HMENU0/HMENU00016.do</a> · <a href="https://www.topik.go.kr/HMENU0/HMENU00017.do" rel="noopener">https://www.topik.go.kr/HMENU0/HMENU00017.do</a>. 2026년 12월 11일에 확인한 내용이며 바뀔 수 있습니다.</p>
 <p class="fine">이 글은 주식회사 위슬리가 공식 안내를 읽고 정리한 것으로, 시험 시행 기관의 공식 안내가 아닙니다. 일정·응시료·규정은 반드시 TOPIK 공식 사이트에서 확인하세요.</p>
+<p class="more-h">다른 안내 글</p>
+<ul class="more-list">
+  <li><a href="../../guide/topik-overview/">TOPIK 한눈에 보기</a></li>
+  <li><a href="../../guide/schedule-2027/">2027년 TOPIK 일정</a></li>
+  <li><a href="../../news/topik-register.html#ko">한국에서 TOPIK 접수하기</a></li>
+  <li><a href="../../guide/exam-day/">TOPIK 시험 당일, 이것만 챙기세요</a></li>
+  <li><a href="../../guide/writing-51-52/">51·52번 빈칸, 이렇게 채우세요</a></li>
+  <li><a href="../../guide/writing-53-chart/">53번 그래프·표 설명, 문장 틀로 쓰세요</a></li>
+  <li><a href="../../guide/writing-53-54-answer-sheet/">53·54번 원고지 답안, 이렇게 쓰세요</a></li>
+</ul>
+<p class="more"><a href="../../guide/">TOPIK 안내 글 →</a></p>
 </article></div>
 <div class="cta"><div class="wrap"><h2>TOPIK 공개 기출 · 쓰기 AI 첨삭</h2><div class="stores"><a class="store" href="https://with-ly.kr/app?c=guide_web">withly TOPIK 앱 받기</a></div></div></div>
 </main>
 <footer class="foot"><div class="wrap">
   <nav>
     <a href="../../">withly TOPIK 홈</a>
+    <a href="../../guide/">TOPIK 안내 글</a>
     <a href="../../support.html">지원 · Support</a>
     <a href="../../privacy.html">개인정보처리방침 · Privacy</a>
     <a href="../../terms.html">이용약관 · Terms</a>
