@@ -252,6 +252,7 @@ a.chip:hover { background: var(--accent); color: var(--on-accent); }
   .hero2 .stores { flex-wrap: nowrap; margin-top: 16px; }
   .hero2 .store { flex: 1; padding: 0 10px; }
   .hero2-note { margin-top: 12px; }
+  .hero2-text > .stores:last-child { margin-bottom: 14px; }
   .ans { padding-top: 106px; }
   .ans-gaon { width: 128px; right: 26px; top: 0; }
 }
