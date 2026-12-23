@@ -1,44 +1,50 @@
-// 언어 전환. 스크립트가 막히면 세 언어가 모두 보인다(noscript 대비로 초기 상태는 CSS가 아니라 JS가 정한다).
+// 언어 전환. 스크립트가 막히면 처음 언어(한국어)가 보이고, 첫 화면은 꼬리·언어 칸의 /ja/ · /en/ 주소로 갈 수 있다.
 (function () {
-  var sections = Array.prototype.slice.call(document.querySelectorAll('section[data-lang]'));
-  var buttons = Array.prototype.slice.call(document.querySelectorAll('.langs button'));
+  var all = function (q) { return Array.prototype.slice.call(document.querySelectorAll(q)); };
+  var sections = all('section[data-lang]');
+  var parts = all('section[data-lang], nav[data-lang]');   // 본문과 언어별 메뉴를 함께 바꾼다
+  var buttons = all('.langs button');
   if (!sections.length || !buttons.length) return;
+  var known = sections.map(function (s) { return s.getAttribute('data-lang'); });
 
   function show(lang) {
-    sections.forEach(function (s) { s.hidden = s.getAttribute('data-lang') !== lang; });
-    buttons.forEach(function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-lang') === lang)); });
-    try { history.replaceState(null, '', '#' + lang); } catch (e) { /* file:// 등 */ }
+    parts.forEach(function (s) { s.hidden = s.getAttribute('data-lang') !== lang; });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    var sec = sections[known.indexOf(lang)];
+    document.documentElement.lang = sec.lang || lang;      // 화면 낭독기·번역 기능이 읽는 언어
+    if (sec.getAttribute('data-title')) document.title = sec.getAttribute('data-title');
   }
 
-  // 언어 버튼이 아니라 본문 앵커 링크를 눌렀을 때는 해시를 언어 코드로 덮어쓰지 않는다
-  window.addEventListener('hashchange', function () {
-    var id = (location.hash || '').replace('#', '');
-    if (known.indexOf(id) >= 0) { show(id); return; }
-    var el = id ? document.getElementById(id) : null;
+  // 주소의 # 뒤가 언어면 그 언어, 본문 앵커(#art7-ja 등)면 그 앵커가 든 언어
+  function langOf(id) {
+    if (!id) return '';
+    if (known.indexOf(id) >= 0) return id;
+    var el = document.getElementById(id);
     var sec = el && el.closest ? el.closest('section[data-lang]') : null;
-    if (sec) {
-      var lang = sec.getAttribute('data-lang');
-      sections.forEach(function (s) { s.hidden = s.getAttribute('data-lang') !== lang; });
-      buttons.forEach(function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-lang') === lang)); });
-      el.scrollIntoView();
-    }
-  });
+    return sec ? sec.getAttribute('data-lang') : '';
+  }
+  var hash = function () { return (location.hash || '').replace('#', ''); };
 
-  var known = sections.map(function (s) { return s.getAttribute('data-lang'); });
-  var fromHash = (location.hash || '').replace('#', '');
-  // 해시가 언어 코드가 아니라 본문 앵커(#art7-ja 등)면 그 앵커가 든 섹션의 언어를 연다
-  var anchorEl = fromHash && known.indexOf(fromHash) < 0 ? document.getElementById(fromHash) : null;
-  var anchorSection = anchorEl && anchorEl.closest ? anchorEl.closest('section[data-lang]') : null;
-  var fromAnchor = anchorSection ? anchorSection.getAttribute('data-lang') : '';
-  var fromBrowser = (navigator.language || 'ko').slice(0, 2);
-  var initial = known.indexOf(fromHash) >= 0 ? fromHash
-    : fromAnchor ? fromAnchor
-    : known.indexOf(fromBrowser) >= 0 ? fromBrowser
-    : known.indexOf('en') >= 0 ? 'en'   // 한·일·영이 아닌 브라우저(베트남·태국 등)는 영어부터(2026-12-02, 8개 언어권 홍보)
-    : known[0];
+  window.addEventListener('hashchange', function () {
+    var id = hash(), lang = langOf(id);
+    if (!lang) return;
+    show(lang);
+    if (lang !== id) document.getElementById(id).scrollIntoView();
+  });
 
   buttons.forEach(function (b) {
-    b.addEventListener('click', function () { show(b.getAttribute('data-lang')); });
+    b.addEventListener('click', function () {
+      var lang = b.getAttribute('data-lang');
+      show(lang);
+      try { history.replaceState(null, '', '#' + lang); } catch (e) { /* file:// 등 */ }
+    });
   });
-  show(initial);
+
+  var browser = (navigator.language || 'ko').slice(0, 2);
+  var first = langOf(hash()) || (known.indexOf(browser) >= 0 ? browser
+    : known.indexOf('en') >= 0 ? 'en'   // 한·일·영이 아닌 브라우저는 영어부터(2026-12-02, 8개 언어권 홍보)
+    : known[0]);
+  show(first);
+  var id = hash();
+  if (id && known.indexOf(id) < 0 && document.getElementById(id)) document.getElementById(id).scrollIntoView();
 })();

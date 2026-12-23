@@ -1,0 +1,2 @@
+# 검색·AI 봇 정책은 Cloudflare가 이 파일 앞에 붙인다. 여기에는 사이트맵 주소만 적는다.
+Sitemap: https://with-ly.kr/sitemap.xml

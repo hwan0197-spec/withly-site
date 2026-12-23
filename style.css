@@ -63,7 +63,7 @@ a { color: var(--primary-dark); }
   border-radius: 8px;
   cursor: pointer;
 }
-.langs button[aria-selected="true"] { background: var(--primary); color: #fff; }
+.langs button[aria-pressed="true"] { background: var(--primary); color: #fff; }
 footer { color: var(--text-secondary); font-size: 14px; max-width: 760px; margin: 0 auto; padding: 0 16px 40px; }
 
 /* ── 홈(회사 소개) ─────────────────────────────── */
@@ -97,3 +97,12 @@ footer nav a { margin-right: 14px; }
   th { white-space: normal; }
   .info th { width: auto; }
 }
+
+/* 본문 바로 가기 · 키보드 초점(2026-12-24) */
+.skip { position: absolute; left: 12px; top: -60px; z-index: 20; padding: 10px 16px; border-radius: 8px; background: #fff; color: var(--primary); font-weight: 700; }
+.skip:focus { top: 8px; }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+header :focus-visible { outline-color: #fff; }
+header nav a[aria-current] { opacity: 1; font-weight: 700; }
+nav[hidden], section[hidden] { display: none; }
+@media (max-width: 600px) { .langs button { min-height: 44px; } }
