@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="img/icon_192.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="home.css?v=20261224a">
+<link rel="stylesheet" href="home.css?v=20261224b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "withly TOPIK", "description": "토픽(TOPIK, 한국어능력시험) 공개 기출 12개 회차로 듣기·읽기·쓰기를 연습하는 앱. 쓰기 51·52번은 AI가 감점 이유와 교정문을 보여 줍니다. iOS·Android 무료 다운로드, 광고 없음.", "url": "https://with-ly.kr/", "inLanguage": "ko", "operatingSystem": "iOS, Android", "applicationCategory": "EducationalApplication", "image": "https://with-ly.kr/img/icon_288.png", "screenshot": ["https://with-ly.kr/img/withly-topik-ko-ai.jpg", "https://with-ly.kr/img/withly-topik-ko-goal.jpg", "https://with-ly.kr/img/withly-topik-ko-rounds.jpg", "https://with-ly.kr/img/withly-topik-ko-modes.jpg", "https://with-ly.kr/img/withly-topik-ko-types.jpg", "https://with-ly.kr/img/withly-topik-ko-analysis.jpg"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "sameAs": ["https://apps.apple.com/app/id6833775457", "https://play.google.com/store/apps/details?id=kr.withly.topik"], "publisher": {"@type": "Organization", "name": "Withly Co., Ltd.", "url": "https://with-ly.kr/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "TOPIK 쓰기를 AI로 첨삭받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 51·52번은 빈칸마다 감점 이유와 고친 문장, 모범답안을 보여 줍니다. 53·54번은 단계별 연습에서 쓴 핵심 문장을 채점하고, 완성한 글은 스스로 점검합니다."}}, {"@type": "Question", "name": "무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "앱을 받고 공개 기출을 푸는 것은 무료이고, 광고와 앱 내 결제가 없습니다. 쓰기 AI 채점은 지금 하루 10회까지 무료입니다."}}, {"@type": "Question", "name": "어떤 기출문제를 풀 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "국립국제교육원이 공개한 TOPIK I·II 12개 회차의 듣기와 읽기, TOPIK II 쓰기입니다. 문항마다 출처를 표시합니다."}}, {"@type": "Question", "name": "해설은 한국어로만 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 화면과 AI 첨삭 설명, 듣기·읽기 해설이 11개 언어로 나옵니다. 시험 지문과 문제는 한국어 원문 그대로입니다."}}, {"@type": "Question", "name": "실제 시험 점수나 급수를 알려 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 점수는 학습 참고용이며, 실제 시험 점수나 급수를 예측하지 않습니다."}}, {"@type": "Question", "name": "TOPIK 공식 앱인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. withly TOPIK은 주식회사 위슬리가 만든 앱이며, 시험을 시행하는 국립국제교육원과 제휴하거나 후원받는 관계가 아닙니다."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "주식회사 위슬리", "alternateName": ["Withly Co., Ltd.", "withly"], "url": "https://with-ly.kr/", "logo": "https://with-ly.kr/img/icon_288.png", "email": "hhchoe@with-ly.com", "address": {"@type": "PostalAddress", "streetAddress": "양재대로97길 54", "addressLocality": "강동구", "addressRegion": "서울특별시", "postalCode": "05374", "addressCountry": "KR"}}</script>
@@ -41,10 +41,14 @@
 <a class="skip" href="#main">본문 바로 가기</a>
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="./" aria-label="withly TOPIK"><span class="b1">withly</span><span class="b2">TOPIK</span></a>
+  <nav class="topnav" data-lang="ko" lang="ko"><a href="guide/">TOPIK 안내 글</a><a href="support.html#ko">지원</a></nav>
+  <nav class="topnav" data-lang="ja" lang="ja" hidden><a href="ja/guide/">TOPIKガイド</a><a href="support.html#ja">サポート</a></nav>
+  <nav class="topnav" data-lang="en" lang="en" hidden><a href="en/guide/">TOPIK guides</a><a href="support.html#en">Support</a></nav>
+  <details class="langmenu"><summary aria-label="언어 · Language"><span>한국어</span></summary>
   <div class="langs" role="group" aria-label="언어 · Language">
     <button type="button" data-lang="ko" lang="ko" aria-pressed="true">한국어</button>
     <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
-    <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+    <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
     <a href="vi/" lang="vi">Tiếng Việt</a>
     <a href="zh-hans/" lang="zh-Hans">简体中文</a>
     <a href="zh-hant/" lang="zh-Hant">繁體中文</a>
@@ -54,19 +58,24 @@
     <a href="th/" lang="th">ไทย</a>
     <a href="id/" lang="id">Bahasa Indonesia</a>
   </div>
+  </details>
 </div></header>
 <main id="main">
 <section data-lang="ko" lang="ko" data-title="withly TOPIK — 토픽(TOPIK) 공개 기출 · 쓰기 AI 첨삭 | 주식회사 위슬리">
-<div class="hero"><div class="wrap hero-in">
-  <div class="hero-text">
-    <a class="hero-pill" href="news/topik-register.html#ko"><b>새 글</b><span>한국에서 TOPIK 접수하기 · 화면&nbsp;가이드&nbsp;→</span></a>
-    <p class="eyebrow">TOPIK I · II 연습 앱</p>
-    <h1>TOPIK 공개 기출<br><em>쓰기는 AI 첨삭까지</em></h1>
-    <p class="hero-sub">듣기 · 읽기 · 쓰기 · 모의고사</p>
-    <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&amp;ct=homepage&amp;mt=8">App Store에서 받기</a><a class="store" href="https://play.google.com/store/apps/details?id=kr.withly.topik&amp;referrer=utm_source%3Dhomepage%26utm_medium%3Dweb%26utm_campaign%3Dhomepage">Google Play에서 받기</a></div>
-    <p class="hero-note">iOS · Android 무료 다운로드 · 광고 없음</p>
+<div class="hero2"><div class="wrap hero2-in">
+  <div class="hero2-text">
+    <h1><span>TOPIK 쓰기,</span> <span>어디서 깎였는지</span> <span>바로 보여요</span></h1>
+    <p class="hero2-sub">쓰기 51·52번은 AI가 감점 이유와 고친 문장을 알려 주고, 듣기와 읽기는 공개 기출로 연습해요.</p>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&amp;ct=homepage&amp;mt=8">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=kr.withly.topik&amp;referrer=utm_source%3Dhomepage%26utm_medium%3Dweb%26utm_campaign%3Dhomepage">Google Play</a></div>
+    <p class="hero2-note">무료 다운로드 · 광고 없음 · 11개 언어</p>
   </div>
-  <div class="hero-phone"><div class="phone"><img src="img/withly-topik-ko-ai.jpg" width="540" height="1173" alt="withly TOPIK — 쓰기 AI 채점 결과 화면" fetchpriority="high"></div></div>
+  <div class="ans"><img class="ans-gaon" src="img/gaon-head.webp" width="470" height="450" alt="" fetchpriority="high"><div class="ans-paper"><div class="ans-in">
+    <p class="ans-top"><b>쓰기 51번</b><span><strong>8</strong> / 10</span></p>
+    <div class="ans-text" lang="ko"><p>한국 음식과 고향 음식은 제가 직접</p>
+    <p class="ans-fix"><i>㉠</i><del>만들게요</del><ins aria-label="만들겠습니다"><img src="img/fix-word.svg" width="355" height="95" alt=""></ins><img class="ans-hand" src="img/gaon-brush.webp" width="362" height="139" alt=""></p>
+    <p>오실 수 있는지 목요일까지 <i>㉡</i> <b>알려 주시기 바랍니다</b>.</p></div>
+    <ul class="ans-rows"><li><i lang="ko">㉠</i><b class="bad">문체 −2</b><span>초대 글이 ‘-습니다’로 끝나니 맞춰 써요.</span><em><strong>3</strong>/5</em></li><li><i lang="ko">㉡</i><b class="ok">감점 없음</b><span>부탁하는 글에 맞아요.</span><em><strong>5</strong>/5</em></li></ul>
+  </div></div></div>
 </div></div>
 <div class="wrap block"><h2 class="sr">영역별 연습</h2><div class="tiles"><div class="tile tile-writing"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M12 20h9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>쓰기</span></div><div class="tile tile-reading"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" fill="currentColor" stroke="none"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>읽기</span></div><div class="tile tile-listening"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z" fill="currentColor" stroke="none"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M3 18v-6a9 9 0 0 1 18 0v6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>듣기</span></div><div class="tile tile-mock"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><circle cx="12" cy="14" r="8" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M10 2h4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 14l3-3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>모의고사</span></div></div></div>
 <div class="wrap block"><a class="guide" href="news/topik-register.html#ko"><img src="https://yyqlkwhfdnvtesnmvvrq.supabase.co/storage/v1/object/public/news-images/thumbs/register_v3.png" width="1200" height="675" alt="" loading="lazy"><div class="guide-text"><p class="guide-label">TOPIK 소식 · 시험 가이드</p><h2>한국에서 TOPIK 접수하기</h2><p class="guide-p">실제 접수 화면 9장으로 순서대로 정리했습니다. 지역별 접수일, 사진 규격, 시험장 고르기와 바꾸기, 환불 기한까지.</p><span class="guide-more">접수 가이드 보기 →</span></div></a></div>
@@ -96,16 +105,20 @@
 <div class="wrap block"><h2>회사 정보</h2><table class="info"><tr><th scope="row">법인명</th><td>주식회사 위슬리 (Withly Co., Ltd.)</td></tr><tr><th scope="row">주소</th><td>서울특별시 강동구 양재대로97길 54 (05374)</td></tr><tr><th scope="row">문의</th><td><a href="mailto:hhchoe@with-ly.com">hhchoe@with-ly.com</a></td></tr><tr><th scope="row">저작권 문의</th><td>기출 문항의 저작권 문의도 위 메일로 받습니다. 접수하면 해당 문항을 바로 비공개로 돌립니다.</td></tr></table><p class="disclaimer">TOPIK(한국어능력시험)은 대한민국 국립국제교육원이 시행하는 시험입니다. withly TOPIK은 해당 기관과 제휴하거나 후원받는 관계가 아닙니다. 해설·모범답안·연습 문항은 withly가 작성했습니다.</p></div>
 </section>
 <section data-lang="ja" lang="ja" data-title="withly TOPIK — TOPIK(韓国語能力試験)過去問・作文AI添削" hidden>
-<div class="hero"><div class="wrap hero-in">
-  <div class="hero-text">
-    <a class="hero-pill" href="news/topik-register.html#ja"><b>新着</b><span>韓国でのTOPIK出願ガイド&nbsp;→</span></a>
-    <p class="eyebrow">TOPIK I・II 練習アプリ</p>
-    <h1>TOPIK 公開過去問<br><em>作文はAI添削まで</em></h1>
-    <p class="hero-sub">聞き取り ・ 読解 ・ 作文 ・ 模擬試験</p>
-    <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&amp;ct=homepage&amp;mt=8">App Storeで入手</a><a class="store" href="https://play.google.com/store/apps/details?id=kr.withly.topik&amp;referrer=utm_source%3Dhomepage%26utm_medium%3Dweb%26utm_campaign%3Dhomepage">Google Playで入手</a></div>
-    <p class="hero-note">iOS・Android 無料ダウンロード・広告なし</p>
+<div class="hero2"><div class="wrap hero2-in">
+  <div class="hero2-text">
+    <h1><span>TOPIKの作文、</span><span>どこで減点されたか</span><span>すぐわかる</span></h1>
+    <p class="hero2-sub">作文51・52番は、AIが減点の理由と直した文を示します。聞き取りと読解は公開過去問で練習できます。</p>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&amp;ct=homepage&amp;mt=8">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=kr.withly.topik&amp;referrer=utm_source%3Dhomepage%26utm_medium%3Dweb%26utm_campaign%3Dhomepage">Google Play</a></div>
+    <p class="hero2-note">無料ダウンロード・広告なし・11言語</p>
   </div>
-  <div class="hero-phone"><div class="phone"><img src="img/withly-topik-ja-ai.jpg" width="540" height="1173" alt="withly TOPIK — 作文のAI採点結果の画面" fetchpriority="high"></div></div>
+  <div class="ans"><img class="ans-gaon" src="img/gaon-head.webp" width="470" height="450" alt="" fetchpriority="high"><div class="ans-paper"><div class="ans-in">
+    <p class="ans-top"><b>作文 51番</b><span><strong>8</strong> / 10</span></p>
+    <div class="ans-text" lang="ko"><p>한국 음식과 고향 음식은 제가 직접</p>
+    <p class="ans-fix"><i>㉠</i><del>만들게요</del><ins aria-label="만들겠습니다"><img src="img/fix-word.svg" width="355" height="95" alt=""></ins><img class="ans-hand" src="img/gaon-brush.webp" width="362" height="139" alt=""></p>
+    <p>오실 수 있는지 목요일까지 <i>㉡</i> <b>알려 주시기 바랍니다</b>.</p></div>
+    <ul class="ans-rows"><li><i lang="ko">㉠</i><b class="bad">文体 −2</b><span>招待文の「-습니다」にそろえます。</span><em><strong>3</strong>/5</em></li><li><i lang="ko">㉡</i><b class="ok">減点なし</b><span>お願いの文に合っています。</span><em><strong>5</strong>/5</em></li></ul>
+  </div></div></div>
 </div></div>
 <div class="wrap block"><h2 class="sr">分野別練習</h2><div class="tiles"><div class="tile tile-writing"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M12 20h9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>作文</span></div><div class="tile tile-reading"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" fill="currentColor" stroke="none"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>読解</span></div><div class="tile tile-listening"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z" fill="currentColor" stroke="none"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M3 18v-6a9 9 0 0 1 18 0v6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>聞き取り</span></div><div class="tile tile-mock"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><circle cx="12" cy="14" r="8" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M10 2h4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 14l3-3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>模擬試験</span></div></div></div>
 <div class="wrap block"><a class="guide" href="news/topik-register.html#ja"><img src="https://yyqlkwhfdnvtesnmvvrq.supabase.co/storage/v1/object/public/news-images/thumbs/register_v3.png" width="1200" height="675" alt="" loading="lazy"><div class="guide-text"><p class="guide-label">TOPIKお知らせ · 試験ガイド</p><h2>韓国でTOPIKに出願する</h2><p class="guide-p">実際の出願画面9枚で順番にまとめました。地域ごとの開始日、写真の規格、試験会場の選び方と変更、払い戻しの期限まで。</p><span class="guide-more">出願ガイドを見る →</span></div></a></div>
@@ -135,16 +148,20 @@
 <div class="wrap block"><h2>会社情報</h2><table class="info"><tr><th scope="row">法人名</th><td>株式会社ウィズリー (Withly Co., Ltd.)</td></tr><tr><th scope="row">所在地</th><td>大韓民国 ソウル特別市 江東区 ヤンジェデロ97ギル 54 (05374)</td></tr><tr><th scope="row">お問い合わせ</th><td><a href="mailto:hhchoe@with-ly.com">hhchoe@with-ly.com</a></td></tr><tr><th scope="row">著作権のお問い合わせ</th><td>過去問の著作権に関するお問い合わせも上記メールで受け付けます。受け付け次第、該当する問題を直ちに非公開にします。</td></tr></table><p class="disclaimer">TOPIK(韓国語能力試験)は大韓民国の国立国際教育院が実施する試験です。withly TOPIK は同機関と提携・後援の関係にありません。解説・模範解答・練習問題は withly が作成しました。</p></div>
 </section>
 <section data-lang="en" lang="en" data-title="withly TOPIK — TOPIK Past Exams &amp; AI Writing Feedback" hidden>
-<div class="hero"><div class="wrap hero-in">
-  <div class="hero-text">
-    <a class="hero-pill" href="news/topik-register.html#en"><b>New</b><span>How to register for TOPIK in&nbsp;Korea&nbsp;→</span></a>
-    <p class="eyebrow">TOPIK I · II practice app</p>
-    <h1>Released TOPIK exams<br><em>with AI feedback on writing</em></h1>
-    <p class="hero-sub">Listening · Reading · Writing · Mock exams</p>
-    <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&amp;ct=homepage&amp;mt=8">Get it on the App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=kr.withly.topik&amp;referrer=utm_source%3Dhomepage%26utm_medium%3Dweb%26utm_campaign%3Dhomepage">Get it on Google Play</a></div>
-    <p class="hero-note">Free to download on iOS and Android · No ads</p>
+<div class="hero2"><div class="wrap hero2-in">
+  <div class="hero2-text">
+    <h1><span>See where</span> <span>you lost points</span> <span>in TOPIK writing</span></h1>
+    <p class="hero2-sub">For questions 51 and 52, AI explains each deduction and shows a corrected sentence. Practice listening and reading with released past exams.</p>
+    <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&amp;ct=homepage&amp;mt=8">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=kr.withly.topik&amp;referrer=utm_source%3Dhomepage%26utm_medium%3Dweb%26utm_campaign%3Dhomepage">Google Play</a></div>
+    <p class="hero2-note">Free download · No ads · 11 languages</p>
   </div>
-  <div class="hero-phone"><div class="phone"><img src="img/withly-topik-en-ai.jpg" width="540" height="1173" alt="withly TOPIK — AI writing grading result screen" fetchpriority="high"></div></div>
+  <div class="ans"><img class="ans-gaon" src="img/gaon-head.webp" width="470" height="450" alt="" fetchpriority="high"><div class="ans-paper"><div class="ans-in">
+    <p class="ans-top"><b>Writing 51</b><span><strong>8</strong> / 10</span></p>
+    <div class="ans-text" lang="ko"><p>한국 음식과 고향 음식은 제가 직접</p>
+    <p class="ans-fix"><i>㉠</i><del>만들게요</del><ins aria-label="만들겠습니다"><img src="img/fix-word.svg" width="355" height="95" alt=""></ins><img class="ans-hand" src="img/gaon-brush.webp" width="362" height="139" alt=""></p>
+    <p>오실 수 있는지 목요일까지 <i>㉡</i> <b>알려 주시기 바랍니다</b>.</p></div>
+    <ul class="ans-rows"><li><i lang="ko">㉠</i><b class="bad">Style −2</b><span>Match the “-습니다” ending.</span><em><strong>3</strong>/5</em></li><li><i lang="ko">㉡</i><b class="ok">No errors</b><span>Right for a polite request.</span><em><strong>5</strong>/5</em></li></ul>
+  </div></div></div>
 </div></div>
 <div class="wrap block"><h2 class="sr">Practice by section</h2><div class="tiles"><div class="tile tile-writing"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M12 20h9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>Writing</span></div><div class="tile tile-reading"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" fill="currentColor" stroke="none"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>Reading</span></div><div class="tile tile-listening"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z" fill="currentColor" stroke="none"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M3 18v-6a9 9 0 0 1 18 0v6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>Listening</span></div><div class="tile tile-mock"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><g class="g-fill"><circle cx="12" cy="14" r="8" fill="currentColor" stroke="none"/></g><g class="g-line"><path d="M10 2h4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 14l3-3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>Mock exam</span></div></div></div>
 <div class="wrap block"><a class="guide" href="news/topik-register.html#en"><img src="https://yyqlkwhfdnvtesnmvvrq.supabase.co/storage/v1/object/public/news-images/thumbs/register_v3.png" width="1200" height="675" alt="" loading="lazy"><div class="guide-text"><p class="guide-label">TOPIK News · Exam guide</p><h2>Registering for TOPIK in Korea</h2><p class="guide-p">A step-by-step walkthrough with 9 real screens: when each region opens, photo requirements, choosing and changing your test center, and refund deadlines.</p><span class="guide-more">Read the guide →</span></div></a></div>
@@ -201,6 +218,6 @@
   </nav>
   <p>© 2026 Withly Co., Ltd.</p>
 </div></footer>
-<script src="lang.js?v=20261224a"></script>
+<script src="lang.js?v=20261224b"></script>
 </body>
 </html>

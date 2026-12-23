@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="../img/icon_192.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../home.css?v=20261224a">
+<link rel="stylesheet" href="../home.css?v=20261224b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "withly TOPIK", "description": "Luyện thi TOPIK (năng lực tiếng Hàn) bằng đề của 12 kỳ thi đã công bố. AI chỉ ra vì sao bài Viết bị trừ điểm và cách sửa. Tải miễn phí, không quảng cáo.", "url": "https://with-ly.kr/vi/", "inLanguage": "vi", "operatingSystem": "iOS, Android", "applicationCategory": "EducationalApplication", "image": "https://with-ly.kr/img/icon_288.png", "screenshot": ["https://with-ly.kr/img/lp/withly-topik-vi-ai.jpg", "https://with-ly.kr/img/lp/withly-topik-vi-rounds.jpg", "https://with-ly.kr/img/lp/withly-topik-vi-modes.jpg", "https://with-ly.kr/img/lp/withly-topik-vi-analysis.jpg"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "sameAs": ["https://apps.apple.com/app/id6833775457", "https://play.google.com/store/apps/details?id=kr.withly.topik"], "publisher": {"@type": "Organization", "name": "Withly Co., Ltd.", "url": "https://with-ly.kr/"}}</script>
 <style>
 body.home.lp { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Noto Sans Thai", "Thonburi", "Noto Sans Myanmar", "Myanmar Sangam MN", "Myanmar Text", "PingFang SC", "PingFang TC", "Noto Sans SC", "Noto Sans TC", "Microsoft YaHei", "Microsoft JhengHei", sans-serif; }
@@ -38,6 +38,7 @@ body.home.lp { font-family: "Pretendard Variable", Pretendard, -apple-system, Bl
 /* home.css의 body 규칙(word-break: keep-all — 한국어용)이 [lang] 규칙을 이겨서, 띄어쓰기가 없는 언어는 여기서 다시 푼다 */
 body.home.lp:lang(zh), body.home.lp:lang(th), body.home.lp:lang(my) { word-break: normal; }
 body.home.lp:lang(zh) { line-break: strict; }
+body.home.lp:lang(zh-Hant) { font-family: "Pretendard Variable", Pretendard, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }  /* 간체 글꼴이 먼저 걸리지 않게 */
 .lp .topbar-in { gap: 14px; }
 .lp .langs [aria-current] { pointer-events: none; }
 .lp .hero h1 { font-size: clamp(30px, 5vw, 46px); }
@@ -61,6 +62,8 @@ body.home.lp:lang(zh) { line-break: strict; }
 <a class="skip" href="#main">Chuyển đến nội dung chính</a>
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="../" aria-label="withly TOPIK"><span class="b1">withly</span><span class="b2">TOPIK</span></a>
+  <nav class="topnav"><a href="guide/topik-start/">Bắt đầu ôn thi TOPIK</a><a href="../support.html#en">Hỗ trợ</a></nav>
+  <details class="langmenu"><summary aria-label="Ngôn ngữ"><span>Tiếng Việt</span></summary>
   <nav class="langs" aria-label="Ngôn ngữ">
     <a href="../#ko" lang="ko">한국어</a>
     <a href="../ja/" lang="ja">日本語</a>
@@ -74,19 +77,26 @@ body.home.lp:lang(zh) { line-break: strict; }
     <a href="../th/" lang="th">ไทย</a>
     <a href="../id/" lang="id">Bahasa Indonesia</a>
   </nav>
+  </details>
 </div></header>
 <main id="main">
-<div class="hero"><div class="wrap hero-in">
-  <div class="hero-text">
-    <a class="hero-pill" href="../news/topik-register.html#vi"><b>Hướng dẫn thi</b><span>Đăng ký thi TOPIK tại Hàn Quốc&nbsp;→</span></a>
+<div class="hero2"><div class="wrap hero2-in">
+  <div class="hero2-text">
     <p class="eyebrow">Luyện đề thi TOPIK, AI chữa bài Viết</p>
     <h1>withly TOPIK</h1>
-    <p class="hero-sub">Luyện thi TOPIK (năng lực tiếng Hàn) bằng đề của 12 kỳ thi đã công bố. AI chỉ ra vì sao bài Viết bị trừ điểm và cách sửa. Tải miễn phí, không quảng cáo.</p>
+    <p class="hero2-sub">Luyện thi TOPIK (năng lực tiếng Hàn) bằng đề của 12 kỳ thi đã công bố. AI chỉ ra vì sao bài Viết bị trừ điểm và cách sửa. Tải miễn phí, không quảng cáo.</p>
     <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6833775457?pt=129787812&amp;ct=homepage&amp;mt=8">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=kr.withly.topik&amp;referrer=utm_source%3Dhomepage%26utm_medium%3Dweb%26utm_campaign%3Dhomepage">Google Play</a></div>
+    <a class="hero2-link" href="../news/topik-register.html#vi">Đăng ký thi TOPIK tại Hàn Quốc&nbsp;→</a>
   </div>
-  <div class="hero-phone"><img src="../img/lp/withly-topik-vi-ai.jpg" width="540" height="960" alt="withly TOPIK — Viết TOPIK: AI chấm điểm và chữa bài (câu 51–54)" fetchpriority="high" style="width:min(300px,70vw);border-radius:22px;margin-bottom:-60px;box-shadow:0 24px 48px rgba(4,40,42,.28)"></div>
+  <div class="ans"><img class="ans-gaon" src="../img/gaon-head.webp" width="470" height="450" alt="" fetchpriority="high"><div class="ans-paper"><div class="ans-in">
+    <p class="ans-top"><b>Viết 51</b><span><strong>8</strong> / 10</span></p>
+    <div class="ans-text" lang="ko"><p>한국 음식과 고향 음식은 제가 직접</p>
+    <p class="ans-fix"><i>㉠</i><del>만들게요</del><ins aria-label="만들겠습니다"><img src="../img/fix-word.svg" width="355" height="95" alt=""></ins><img class="ans-hand" src="../img/gaon-brush.webp" width="362" height="139" alt=""></p>
+    <p>오실 수 있는지 목요일까지 <i>㉡</i> <b>알려 주시기 바랍니다</b>.</p></div>
+    <ul class="ans-rows"><li><i lang="ko">㉠</i><b class="bad">Văn phong −2</b><span><b class="ok" lang="ko">만들겠습니다</b></span><em><strong>3</strong>/5</em></li><li><i lang="ko">㉡</i><b class="ok">Không có lỗi</b><span></span><em><strong>5</strong>/5</em></li></ul>
+  </div></div></div>
 </div></div>
-<div class="wrap block" style="padding-top:72px"><div class="gallery"><img src="../img/lp/withly-topik-vi-rounds.jpg" width="540" height="960" alt="withly TOPIK — Đề thi TOPIK đã công bố" loading="lazy"><img src="../img/lp/withly-topik-vi-modes.jpg" width="540" height="960" alt="withly TOPIK — Chế độ thi và Chế độ luyện tập" loading="lazy"><img src="../img/lp/withly-topik-vi-analysis.jpg" width="540" height="960" alt="withly TOPIK — Phân tích kết quả thi" loading="lazy"></div></div>
+<div class="wrap block"><div class="gallery"><img src="../img/lp/withly-topik-vi-ai.jpg" width="540" height="960" alt="withly TOPIK — Viết TOPIK: AI chấm điểm và chữa bài (câu 51–54)" loading="lazy"><img src="../img/lp/withly-topik-vi-rounds.jpg" width="540" height="960" alt="withly TOPIK — Đề thi TOPIK đã công bố" loading="lazy"><img src="../img/lp/withly-topik-vi-modes.jpg" width="540" height="960" alt="withly TOPIK — Chế độ thi và Chế độ luyện tập" loading="lazy"><img src="../img/lp/withly-topik-vi-analysis.jpg" width="540" height="960" alt="withly TOPIK — Phân tích kết quả thi" loading="lazy"></div></div>
 <div class="wrap block"><div class="desc">
 <p>Đừng chỉ dừng lại ở điểm số bài viết TOPIK. Với câu 51 và 52, xem ngay vì sao bạn bị trừ điểm và cách sửa.</p>
 <p>withly TOPIK giúp bạn luyện Nghe, Đọc và Viết bằng các đề thi TOPIK đã công bố.</p>
@@ -158,6 +168,6 @@ body.home.lp:lang(zh) { line-break: strict; }
   </nav>
   <p>© 2026 Withly Co., Ltd.</p>
 </div></footer>
-<script>(function(){var n=document.querySelector('.langs'),a=n&&n.querySelector('[aria-current]');if(a)n.scrollLeft=a.offsetLeft-n.offsetLeft-40;})();</script>
+<script>(function(){var m=document.querySelector('.langmenu');document.addEventListener('click',function(e){if(!m.contains(e.target))m.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape')m.open=false;});})();</script>
 </body>
 </html>

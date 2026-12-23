@@ -11,6 +11,8 @@
     parts.forEach(function (s) { s.hidden = s.getAttribute('data-lang') !== lang; });
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
     var sec = sections[known.indexOf(lang)];
+    var label = document.querySelector('.langmenu summary span');
+    buttons.forEach(function (b) { if (label && b.getAttribute('data-lang') === lang) { label.textContent = b.textContent; label.lang = lang; } });
     document.documentElement.lang = sec.lang || lang;      // 화면 낭독기·번역 기능이 읽는 언어
     if (sec.getAttribute('data-title')) document.title = sec.getAttribute('data-title');
   }
@@ -36,9 +38,18 @@
     b.addEventListener('click', function () {
       var lang = b.getAttribute('data-lang');
       show(lang);
+      var menu = b.closest ? b.closest('details') : null;
+      if (menu) menu.open = false;
       try { history.replaceState(null, '', '#' + lang); } catch (e) { /* file:// 등 */ }
     });
   });
+
+  // 언어 메뉴: 밖을 누르거나 Esc를 누르면 닫는다
+  var langmenu = document.querySelector('.langmenu');
+  if (langmenu) {
+    document.addEventListener('click', function (e) { if (!langmenu.contains(e.target)) langmenu.open = false; });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') langmenu.open = false; });
+  }
 
   var browser = (navigator.language || 'ko').slice(0, 2);
   var first = langOf(hash()) || (known.indexOf(browser) >= 0 ? browser
