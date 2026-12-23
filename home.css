@@ -247,7 +247,7 @@ a.chip:hover { background: var(--accent); color: var(--on-accent); }
   .hero2 h1 { font-size: clamp(27px, 8.2vw, 38px); }
   .hero2 h1 { text-wrap: balance; }
   .hero2 h1 span { display: inline; }
-  [lang="ja"] .hero2 h1 span { white-space: nowrap; }
+  [lang="ja"] .hero2 h1 span, [lang^="zh"] .hero2 h1 span { white-space: nowrap; }
   .hero2-sub { margin-top: 10px; font-size: 16px; }
   .hero2 .stores { flex-wrap: nowrap; margin-top: 16px; }
   .hero2 .store { flex: 1; padding: 0 10px; }
@@ -283,3 +283,20 @@ a.chip:hover { background: var(--accent); color: var(--on-accent); }
 .langmenu .langs [aria-pressed="true"], .langmenu .langs [aria-current] { background: var(--accent-soft); color: var(--accent-strong); box-shadow: none; }
 @media (max-width: 679.9px) { .topnav { display: none; } }
 @media (max-width: 380px) { .topbar-in > .brand .b2 { display: inline; } }
+
+/* 8개 언어(2026-12-24) — 안내 글·접수 글. 태국어·미얀마어·중국어는 띄어쓰기로 끊지 않는다 */
+body.home:lang(th), body.home:lang(my) { word-break: normal; font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Thai", Thonburi, "Leelawadee UI", "Noto Sans Myanmar", "Myanmar Sangam MN", "Myanmar Text", sans-serif; }
+body.home:lang(zh) { word-break: normal; line-break: strict; }
+body.home:lang(zh-Hans) { font-family: "Pretendard Variable", Pretendard, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+body.home:lang(zh-Hant) { font-family: "Pretendard Variable", Pretendard, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+body.home:lang(my) { line-height: 1.9; }
+.post:lang(my) { line-height: 2; }
+.hero2 h1:lang(my), .post-hero h1:lang(my) { line-height: 1.6; letter-spacing: 0; }
+.hero2 h1:lang(th), .post-hero h1:lang(th) { line-height: 1.4; letter-spacing: 0; }
+.feats .shot-label { margin-bottom: 4px; }
+.feats .tcard h3 { font-size: 19px; line-height: 1.4; }
+@media (max-width: 860px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile:lang(my), .tile:lang(mn), .tile:lang(uz), .tile:lang(id) { padding: 0 12px; gap: 10px; font-size: 16px; line-height: 1.4; }
+}
+.post p, .post li, .guide-p, .tcard p, .hero2-sub { overflow-wrap: anywhere; }

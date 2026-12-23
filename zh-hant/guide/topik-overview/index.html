@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一次看懂TOPIK — 考試架構與級數標準 | withly TOPIK</title>
+<meta name="description" content="TOPIK（韓國語文能力測驗）是由韓國國立國際教育院（NIIED）舉辦的韓語考試。考試分為紙筆測驗（PBT）和電腦測驗（IBT），本文以紙筆測驗為準。">
+<meta name="theme-color" content="#08777C">
+<link rel="canonical" href="https://with-ly.kr/zh-hant/guide/topik-overview/">
+<link rel="alternate" hreflang="x-default" href="https://with-ly.kr/guide/topik-overview/">
+<link rel="alternate" hreflang="ko" href="https://with-ly.kr/guide/topik-overview/">
+<link rel="alternate" hreflang="ja" href="https://with-ly.kr/ja/guide/topik-overview/">
+<link rel="alternate" hreflang="en" href="https://with-ly.kr/en/guide/topik-overview/">
+<link rel="alternate" hreflang="vi" href="https://with-ly.kr/vi/guide/topik-overview/">
+<link rel="alternate" hreflang="zh-Hans" href="https://with-ly.kr/zh-hans/guide/topik-overview/">
+<link rel="alternate" hreflang="zh-Hant" href="https://with-ly.kr/zh-hant/guide/topik-overview/">
+<link rel="alternate" hreflang="uz" href="https://with-ly.kr/uz/guide/topik-overview/">
+<link rel="alternate" hreflang="mn" href="https://with-ly.kr/mn/guide/topik-overview/">
+<link rel="alternate" hreflang="my" href="https://with-ly.kr/my/guide/topik-overview/">
+<link rel="alternate" hreflang="th" href="https://with-ly.kr/th/guide/topik-overview/">
+<link rel="alternate" hreflang="id" href="https://with-ly.kr/id/guide/topik-overview/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="withly TOPIK">
+<meta property="og:title" content="一次看懂TOPIK — 考試架構與級數標準">
+<meta property="og:description" content="TOPIK（韓國語文能力測驗）是由韓國國立國際教育院（NIIED）舉辦的韓語考試。考試分為紙筆測驗（PBT）和電腦測驗（IBT），本文以紙筆測驗為準。">
+<meta property="og:url" content="https://with-ly.kr/zh-hant/guide/topik-overview/">
+<meta property="og:image" content="https://with-ly.kr/news/guide.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../img/icon_192.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../home.css?v=20261224c">
+<style>
+.topbar-in { gap: 14px; } .langs [aria-current] { pointer-events: none; }
+/* home.css의 body 규칙(word-break: keep-all — 한국어용)이 [lang] 규칙을 이겨서, 띄어쓰기가 없는 언어는 여기서 다시 푼다 */
+body.home:lang(ja) { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", Meiryo, sans-serif; word-break: normal; line-break: strict; }
+body.home:lang(zh) { word-break: normal; line-break: strict; }
+.post-hero-in.solo { grid-template-columns: 1fr; }
+.post ol { margin: 10px 0; padding-left: 1.4em; } .post ol li { margin: 10px 0; } .post ol li::marker { color: var(--accent); font-weight: 700; }
+.post .tblwrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 14px; }
+.post .tbl { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+.post .tbl th, .post .tbl td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.post .tbl tr:last-child th, .post .tbl tr:last-child td { border-bottom: 0; }
+.post .tbl th { color: var(--text2); font-weight: 700; white-space: nowrap; overflow-wrap: normal; word-break: keep-all; }
+.post .tbl tr:first-child th { background: var(--accent-soft); color: var(--accent-strong); }
+.post .more { margin-top: 12px; font-weight: 600; }
+.post .more-h { margin: 34px 0 8px; font-size: 17px; font-weight: 800; }
+.post .more-list { margin: 0; padding-left: 1.2em; } .post .more-list li { margin: 7px 0; }
+.glist { display: grid; gap: 16px; padding-top: 28px; padding-bottom: 44px; }
+.glist .guide h2 { font-size: 21px; } .glist .guide-p { margin-bottom: 0; } .glist .guide.noimg { grid-template-columns: 1fr; } .glist .guide.noimg .guide-text { padding: 12px 18px; }
+@media (max-width: 640px) { .post .tbl { font-size: 14px; } .post .tbl th, .post .tbl td { padding: 9px 10px; } .post .tbl th { white-space: normal; } .post .tbl th:first-child { min-width: 5.6em; } }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "一次看懂TOPIK — 考試架構與級數標準", "inLanguage": "zh-Hant", "datePublished": "2026-10-30", "dateModified": "2026-12-24", "mainEntityOfPage": "https://with-ly.kr/zh-hant/guide/topik-overview/", "author": {"@type": "Organization", "name": "Withly Co., Ltd.（주식회사 위슬리）", "url": "https://with-ly.kr/"}, "publisher": {"@type": "Organization", "name": "Withly Co., Ltd.（주식회사 위슬리）", "url": "https://with-ly.kr/"}, "image": "https://with-ly.kr/news/guide.png"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "withly TOPIK", "item": "https://with-ly.kr/zh-hant/"}, {"@type": "ListItem", "position": 2, "name": "TOPIK指南文章", "item": "https://with-ly.kr/zh-hant/guide/"}, {"@type": "ListItem", "position": 3, "name": "一次看懂TOPIK", "item": "https://with-ly.kr/zh-hant/guide/topik-overview/"}]}]</script>
+</head>
+<body class="home" lang="zh-Hant">
+<!-- 이 파일은 앱 저장소 scripts/site_i18n.py가 만든다(손으로 고치지 않는다) -->
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="topbar"><div class="wrap topbar-in">
+<a class="brand" href="../../../zh-hant/" aria-label="withly TOPIK"><span class="b1">withly</span><span class="b2">TOPIK</span></a>
+<details class="langmenu"><summary aria-label="語言"><span>繁體中文</span></summary>
+  <nav class="langs" aria-label="語言">
+    <a href="../../../guide/topik-overview/" lang="ko">한국어</a>
+    <a href="../../../ja/guide/topik-overview/" lang="ja">日本語</a>
+    <a href="../../../en/guide/topik-overview/" lang="en">English</a>
+    <a href="../../../vi/guide/topik-overview/" lang="vi">Tiếng Việt</a>
+    <a href="../../../zh-hans/guide/topik-overview/" lang="zh-Hans">简体中文</a>
+    <a href="./" aria-current="page">繁體中文</a>
+    <a href="../../../uz/guide/topik-overview/" lang="uz">Oʻzbekcha</a>
+    <a href="../../../mn/guide/topik-overview/" lang="mn">Монгол</a>
+    <a href="../../../my/guide/topik-overview/" lang="my">မြန်မာ</a>
+    <a href="../../../th/guide/topik-overview/" lang="th">ไทย</a>
+    <a href="../../../id/guide/topik-overview/" lang="id">Bahasa Indonesia</a>
+  </nav>
+  </details>
+</div></header>
+<main id="main">
+<div class="hero post-hero"><div class="wrap post-hero-in">
+<div class="hero-text">
+<p class="eyebrow">TOPIK消息 · 考試指南</p>
+<h1>一次看懂TOPIK — 考試架構與級數標準</h1>
+<p class="hero-note">發布 2026-10-30 · 更新 2026-12-24</p>
+</div>
+<div class="post-thumb"><img src="../../../news/guide.png" alt="" width="1200" height="675"></div>
+</div></div>
+<div class="wrap"><article class="post">
+<p>TOPIK（韓國語文能力測驗）是由韓國國立國際教育院（NIIED）舉辦的韓語考試。考試分為紙筆測驗（PBT）和電腦測驗（IBT），本文以紙筆測驗為準。</p>
+<h2>TOPIK Ⅰ（初級）</h2>
+<ul>
+<li>聽力30題、閱讀40題 — 全部都是4選1的選擇題</li>
+<li>聽力（40分鐘）和閱讀（60分鐘）在同一節連續進行（共100分鐘）</li>
+<li>滿分200分 — 1級80分以上，2級140分以上</li>
+</ul>
+<h2>TOPIK Ⅱ（中級、高級）</h2>
+<ul>
+<li>第1節：聽力50題（60分鐘）、寫作4題（50分鐘）</li>
+<li>第2節：閱讀50題（70分鐘）</li>
+<li>寫作4題：第51、52題是完成句子，第53題是200～300字的說明文（中級），第54題是寫出自己想法的600～700字文章（高級）</li>
+<li>每科100分，滿分300分 — 3級120分以上，4級150分以上，5級190分以上，6級230分以上</li>
+</ul>
+<h2>先知道更安心</h2>
+<ul>
+<li>級數由三個科目加起來的總分決定。只要提高一個較弱的科目，級數就可能不同。</li>
+<li>成績自公布日起2年內有效。</li>
+<li>電腦測驗（IBT）的計分方式不同（TOPIK Ⅱ IBT滿分600分）。</li>
+<li>報名日程和應試用品，每次考試都請務必查看TOPIK官網（www.topik.go.kr）的公告。</li>
+</ul>
+<p class="src">來源：TOPIK官網的PBT考試介紹、題目組成、基本營運規定，韓國教育部第2026-419號公告（2027年韓國語文能力測驗施行計畫）</p>
+<p class="fine">本文由Withly Co., Ltd.閱讀官方說明後整理而成，並非考試主辦單位的官方說明。考試日程、報名費和規定，請務必在TOPIK官網確認。</p>
+<p class="more-h">其他指南文章</p>
+<ul class="more-list">
+<li><a href="../../../zh-hant/guide/topik-start/">第一次準備TOPIK</a></li>
+<li><a href="../../../zh-hant/guide/schedule-2027/">2027年TOPIK考試日程</a></li>
+<li><a href="../../../news/topik-register.html#zh-hant">在韓國報名TOPIK</a></li>
+<li><a href="../../../zh-hant/guide/exam-day/">TOPIK考試當天，準備好這些就夠了</a></li>
+<li><a href="../../../zh-hant/guide/writing-criteria/">TOPIK寫作的評分看什麼？</a></li>
+<li><a href="../../../zh-hant/guide/writing-51-52/">第51、52題的空格，這樣填</a></li>
+<li><a href="../../../zh-hant/guide/writing-53-chart/">第53題的圖表說明，用句型來寫</a></li>
+<li><a href="../../../zh-hant/guide/writing-54/">第54題的長篇文章，這樣安排結構</a></li>
+<li><a href="../../../zh-hant/guide/writing-53-54-answer-sheet/">第53、54題的方格稿紙作答，這樣寫</a></li>
+<li><a href="../../../zh-hant/guide/writing-feedback/">自己練TOPIK寫作，寫完怎麼批改？</a></li>
+</ul>
+<p class="more"><a href="../../../zh-hant/guide/">TOPIK指南文章 →</a></p>
+</article></div>
+<div class="cta"><div class="wrap"><h2>TOPIK公開歷屆試題 · 寫作AI批改</h2><div class="stores"><a class="store" href="https://with-ly.kr/app?c=guide_web">下載withly TOPIK App</a></div></div></div>
+</main>
+<footer class="foot"><div class="wrap">
+<nav>
+<a href="../../../zh-hant/">withly TOPIK首頁</a>
+<a href="../../../zh-hant/guide/">TOPIK指南文章</a>
+<a href="../../../support.html#zh-hant">支援</a>
+<a href="../../../privacy.html#zh-hant">隱私權政策</a>
+<a href="../../../terms.html#zh-hant">服務條款</a>
+</nav>
+<p>© 2026 Withly Co., Ltd.</p>
+</div></footer>
+<script>(function(){var m=document.querySelector('.langmenu');document.addEventListener('click',function(e){if(!m.contains(e.target))m.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape')m.open=false;});})();</script>
+</body>
+</html>

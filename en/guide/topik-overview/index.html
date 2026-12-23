@@ -11,6 +11,14 @@
 <link rel="alternate" hreflang="ko" href="https://with-ly.kr/guide/topik-overview/">
 <link rel="alternate" hreflang="ja" href="https://with-ly.kr/ja/guide/topik-overview/">
 <link rel="alternate" hreflang="en" href="https://with-ly.kr/en/guide/topik-overview/">
+<link rel="alternate" hreflang="vi" href="https://with-ly.kr/vi/guide/topik-overview/">
+<link rel="alternate" hreflang="zh-Hans" href="https://with-ly.kr/zh-hans/guide/topik-overview/">
+<link rel="alternate" hreflang="zh-Hant" href="https://with-ly.kr/zh-hant/guide/topik-overview/">
+<link rel="alternate" hreflang="uz" href="https://with-ly.kr/uz/guide/topik-overview/">
+<link rel="alternate" hreflang="mn" href="https://with-ly.kr/mn/guide/topik-overview/">
+<link rel="alternate" hreflang="my" href="https://with-ly.kr/my/guide/topik-overview/">
+<link rel="alternate" hreflang="th" href="https://with-ly.kr/th/guide/topik-overview/">
+<link rel="alternate" hreflang="id" href="https://with-ly.kr/id/guide/topik-overview/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="withly TOPIK">
 <meta property="og:title" content="TOPIK at a glance — test structure and level cut-offs">
@@ -22,7 +30,7 @@
 <link rel="apple-touch-icon" href="../../../img/icon_192.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../../../home.css?v=20261224b">
+<link rel="stylesheet" href="../../../home.css?v=20261224c">
 <style>
 .topbar-in { gap: 14px; } .langs [aria-current] { pointer-events: none; }
 /* home.css의 body 규칙(word-break: keep-all — 한국어용)이 [lang] 규칙을 이겨서, 띄어쓰기가 없는 언어는 여기서 다시 푼다 */
@@ -50,11 +58,21 @@ body.home:lang(zh) { word-break: normal; line-break: strict; }
 <a class="skip" href="#main">Skip to main content</a>
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="../../../en/" aria-label="withly TOPIK"><span class="b1">withly</span><span class="b2">TOPIK</span></a>
+  <details class="langmenu"><summary aria-label="Language"><span>English</span></summary>
   <nav class="langs" aria-label="Language">
     <a href="../../../guide/topik-overview/" lang="ko">한국어</a>
     <a href="../../../ja/guide/topik-overview/" lang="ja">日本語</a>
-    <a href="./" aria-current="page">EN</a>
+    <a href="./" aria-current="page">English</a>
+    <a href="../../../vi/guide/topik-overview/" lang="vi">Tiếng Việt</a>
+    <a href="../../../zh-hans/guide/topik-overview/" lang="zh-Hans">简体中文</a>
+    <a href="../../../zh-hant/guide/topik-overview/" lang="zh-Hant">繁體中文</a>
+    <a href="../../../uz/guide/topik-overview/" lang="uz">Oʻzbekcha</a>
+    <a href="../../../mn/guide/topik-overview/" lang="mn">Монгол</a>
+    <a href="../../../my/guide/topik-overview/" lang="my">မြန်မာ</a>
+    <a href="../../../th/guide/topik-overview/" lang="th">ไทย</a>
+    <a href="../../../id/guide/topik-overview/" lang="id">Bahasa Indonesia</a>
   </nav>
+  </details>
 </div></header>
 <main id="main">
 <div class="hero post-hero"><div class="wrap post-hero-in">
@@ -116,5 +134,6 @@ body.home:lang(zh) { word-break: normal; line-break: strict; }
   </nav>
   <p>© 2026 Withly Co., Ltd.</p>
 </div></footer>
+<script>(function(){var m=document.querySelector('.langmenu');document.addEventListener('click',function(e){if(!m.contains(e.target))m.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape')m.open=false;});})();</script>
 </body>
 </html>

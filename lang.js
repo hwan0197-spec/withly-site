@@ -7,6 +7,8 @@
   if (!sections.length || !buttons.length) return;
   var known = sections.map(function (s) { return s.getAttribute('data-lang'); });
 
+  var ALIAS = { 'zh-hans': 'zh', zh: 'zh-hans' };   // 접수 글은 예전에 퍼진 #zh, 나머지 쪽은 #zh-hans
+
   function show(lang) {
     parts.forEach(function (s) { s.hidden = s.getAttribute('data-lang') !== lang; });
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
@@ -20,6 +22,7 @@
   // 주소의 # 뒤가 언어면 그 언어, 본문 앵커(#art7-ja 등)면 그 앵커가 든 언어
   function langOf(id) {
     if (!id) return '';
+    if (known.indexOf(id) < 0 && ALIAS[id] && known.indexOf(ALIAS[id]) >= 0) return ALIAS[id];
     if (known.indexOf(id) >= 0) return id;
     var el = document.getElementById(id);
     var sec = el && el.closest ? el.closest('section[data-lang]') : null;
@@ -31,7 +34,8 @@
     var id = hash(), lang = langOf(id);
     if (!lang) return;
     show(lang);
-    if (lang !== id) document.getElementById(id).scrollIntoView();
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView();
   });
 
   buttons.forEach(function (b) {
@@ -51,10 +55,12 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') langmenu.open = false; });
   }
 
-  var browser = (navigator.language || 'ko').slice(0, 2);
-  var first = langOf(hash()) || (known.indexOf(browser) >= 0 ? browser
-    : known.indexOf('en') >= 0 ? 'en'   // 한·일·영이 아닌 브라우저는 영어부터(2026-12-02, 8개 언어권 홍보)
-    : known[0]);
+  // 처음 언어: 주소의 # → 브라우저 언어 → 영어(그 언어가 이 쪽에 없을 때)
+  var nav = (navigator.language || 'ko').toLowerCase();
+  var browser = nav.indexOf('zh') !== 0 ? nav.slice(0, 2)
+    : /hant|tw|hk|mo/.test(nav) ? 'zh-hant'
+    : known.indexOf('zh') >= 0 ? 'zh' : 'zh-hans';
+  var first = langOf(hash()) || (known.indexOf(browser) >= 0 ? browser : known.indexOf('en') >= 0 ? 'en' : known[0]);
   show(first);
   var id = hash();
   if (id && known.indexOf(id) < 0 && document.getElementById(id)) document.getElementById(id).scrollIntoView();
